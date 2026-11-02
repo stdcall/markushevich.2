@@ -1,0 +1,23 @@
+#set document(
+  title: "Теория аналитических функций. Том II. Дальнейшее построение теории",
+  author: "А. И. Маркушевич",
+  date: none,
+)
+#import "frontmatter/cover.typ": cover
+#import "frontmatter/title.typ": title-page
+#import "book-style.typ": book-style
+#cover(volume: 2)
+#counter(page).update(1)
+#title-page()
+#show: book-style
+#include "external-targets.typ"
+#counter(page).update(3)
+#heading(level: 1, numbering: none, outlined: false)[Оглавление]
+#outline(title: none, depth: 2)
+#page(footer: none)[#include "00-preface.typ"]
+#page(footer: none, header: none)[#metadata((kind: "intentional-blank"))]
+#counter(heading).update((4,))
+#include "05-01a-analytic-mappings.typ"
+#include "05-01b-univalence-criteria.typ"
+#include "80-bibliography.typ"
+#include "90-index.typ"
