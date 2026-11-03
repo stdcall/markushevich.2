@@ -5,6 +5,8 @@
 <pt:mobius-disk-examples>
 #metadata((kind: "external-target", volume: 1, number: "4.3"))
 <pt:infinite-products>
+#metadata((kind: "external-target", volume: 1, number: "6.1"))
+<pt:analytic-identity-a-points>
 #metadata((kind: "external-target", volume: 1, number: "I")) <ch:basic-concepts>
 #metadata((kind: "external-target", volume: 1, number: "II"))
 <ch:differentiability-elementary>

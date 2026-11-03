@@ -34,5 +34,6 @@
 #include "06-02b-joukowski-lift.typ"
 #include "06-03a-subharmonic-maximum.typ"
 #include "06-03b-phragmen-lindelof.typ"
+#include "06-04a-poisson-jensen-blaschke.typ"
 #include "80-bibliography.typ"
 #include "90-index.typ"
