@@ -36,5 +36,6 @@
 #include "06-03b-phragmen-lindelof.typ"
 #include "06-04a-poisson-jensen-blaschke.typ"
 #include "06-05a-bounded-type-functions.typ"
+#include "06-06a-bounded-type-boundary.typ"
 #include "80-bibliography.typ"
 #include "90-index.typ"

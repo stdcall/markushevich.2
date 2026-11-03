@@ -67,7 +67,7 @@
   if pages.len() > 0 { [ #text(size: 9pt)[\[#pages.join(", ")\]]] }
 }
 
-#let bib-description(key, mention: true, full: false) = {
+#let bib-description(key, mention: true, full: false, with-note: false) = {
   let entry = bibliography-data.at(key)
   if mention { bib-mention(key) }
   bib-names(entry.author)
@@ -101,7 +101,7 @@
     [, #entry.year]
   }
   if "pages" in entry { [, с.~#entry.pages.replace("--", "–")] }
-  if full and "note" in entry { [. #entry.note] }
+  if (full or with-note) and "note" in entry { [. #entry.note] }
   if full and "origlanguage" in entry {
     [. Язык оригинала: #languages.at(entry.origlanguage)]
   }
