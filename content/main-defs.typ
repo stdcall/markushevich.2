@@ -97,6 +97,8 @@
       equation-number(base).slice(0, -1) + "′" * variant.primes + ")"
     } else if variant.kind == "letter-equation" {
       letter-equation-number(element)
+    } else if variant.kind == "symbolic-equation" {
+      "(" + variant.mark + ")"
     } else { panic("Unexpected equation supplement") }
   } else {
     let place = counter(heading).at(element.location())
@@ -141,6 +143,20 @@
     if body.func() == math.equation { body.body } else { body }
   },
 )
+
+#let symbolic-eq(mark, body) = {
+  assert(type(mark) == str and mark.len() > 0)
+  math.equation(
+    block: true,
+    supplement: metadata((kind: "symbolic-equation", mark: mark)),
+    numbering: _ => "(" + mark + ")",
+    number-align: right + horizon,
+    {
+      counter(math.equation).update(n => n - 1)
+      if body.func() == math.equation { body.body } else { body }
+    },
+  )
+}
 
 #let idx(..path, target: none) = {
   assert(

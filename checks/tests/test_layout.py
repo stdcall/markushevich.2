@@ -263,13 +263,13 @@ class LayoutTests(unittest.TestCase):
                 first_targets = [it["to"] for it in links[:2] + links[3:]]
                 self.assertEqual(len({(p.x, p.y) for p in first_targets}), 1)
 
-    def test_letter_equations_in_note_keep_separate_counter(self):
+    def test_note_equations_keep_separate_counter(self):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / "letter-equations.pdf"
             typst("compile", "checks/fixtures/letter-equations.typ", str(output))
             document = pymupdf.open(output)
             text = " ".join(page.get_text() for page in document)
-            for marker in ("(а)", "(б)", "(1.1:1)", "(1.1:2)"):
+            for marker in ("(а)", "(б)", "(*)", "(1.1:1)", "(1.1:2)"):
                 self.assertEqual(text.count(marker), 2, text)
 
     def test_property_variant_and_continuation_follow_base(self):
