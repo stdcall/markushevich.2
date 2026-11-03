@@ -36,6 +36,12 @@
   body
 }
 
+#let item-number-tag = metadata((kind: "item-number"))
+#let item-number(body) = {
+  set ref(supplement: item-number-tag)
+  body
+}
+
 #let branch-root(n, radicand, branch) = math.attach(
   if n == 2 or n == $2$.body { math.sqrt(radicand) } else {
     math.root(n, radicand)
@@ -189,7 +195,9 @@
     ))
     if properties.len() > 0 and it.form != "page" {
       let target = properties.first()
-      let shown = if it.supplement not in (auto, none, []) {
+      let shown = if it.supplement == item-number-tag {
+        text(weight: "semibold", style: "normal", str(target.value.number))
+      } else if it.supplement not in (auto, none, []) {
         it.supplement
       } else {
         text(

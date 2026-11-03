@@ -245,6 +245,24 @@ class LayoutTests(unittest.TestCase):
             text = " ".join(page.get_text() for page in pymupdf.open(output))
             self.assertIn("1), 2).", " ".join(text.split()))
 
+    def test_bare_item_reference_tracks_number_and_preserves_destination(self):
+        fixture = "checks/fixtures/item-number.typ"
+        for first in (4, 7):
+            with self.subTest(first=first), tempfile.TemporaryDirectory() as directory:
+                output = Path(directory) / "item-number.pdf"
+                typst("compile", "--input", f"start={first}", fixture, str(output))
+                document = pymupdf.open(output)
+                text = " ".join(re.sub("\u00ad\\s*", "", document[0].get_text()).split())
+                self.assertIn(f"Обычная ссылка {first}); только номер {first}.", text)
+                self.assertIn(f"Следующий пример {first + 1}.", text)
+                self.assertIn("первый пример.", text)
+                links = document[0].get_links()
+                self.assertGreaterEqual(len(links), 4)
+                self.assertEqual([it["page"] for it in links[:3]], [1, 1, 2])
+                self.assertTrue(all(it["page"] == 1 for it in links[3:]))
+                first_targets = [it["to"] for it in links[:2] + links[3:]]
+                self.assertEqual(len({(p.x, p.y) for p in first_targets}), 1)
+
     def test_letter_equations_in_note_keep_separate_counter(self):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / "letter-equations.pdf"

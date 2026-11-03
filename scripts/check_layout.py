@@ -58,5 +58,12 @@ def screen(document, *, cover=False):
                     findings.append(dict(page=page.number + 1,
                                          kind="equation-number-overlap",
                                          number=text, text=other_text))
+                elif (other.x1 <= number.x0 and number.x0 - other.x1 < 4
+                      and min(number.y1, other.y1)
+                      - max(number.y0, other.y0) > 1):
+                    findings.append(dict(page=page.number + 1,
+                                         kind="equation-number-clearance",
+                                         number=text, text=other_text,
+                                         gap=number.x0 - other.x1))
     return dict(advisory=True, pages_checked=len(document), findings=findings,
                 pages_requiring_review=sorted({row["page"] for row in findings}))
