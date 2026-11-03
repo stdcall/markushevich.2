@@ -278,6 +278,35 @@ class LayoutTests(unittest.TestCase):
                 self.assertEqual(records[0]["anchor-page"], 2)
                 self.assertEqual(records[0]["entry-page"], 2)
 
+    def test_long_equation_tail_with_note_can_start_on_current_page(self):
+        fixture = "checks/fixtures/long-equation-tail-note.typ"
+        page = json.loads(typst(
+            "eval", "query(<tail-start>).first().location().page()",
+            "--in", fixture, "--format", "json"))
+        self.assertEqual(page, 1)
+        records = json.loads(typst("eval", '''query(metadata).filter(it =>
+          type(it.value) == dictionary and
+          it.value.at("kind", default: none) == "footnote-placement"
+        ).map(it => it.value)''', "--in", fixture, "--format", "json"))
+        self.assertEqual(len(records), 1)
+        self.assertEqual(records[0]["anchor-page"], records[0]["entry-page"])
+
+    def test_numbered_lemmas_are_independent_and_restart_at_next_point(self):
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "lemmas.pdf"
+            typst("compile", "checks/fixtures/numbered-lemmas.typ", str(output))
+            document = pymupdf.open(output)
+            text = " ".join(" ".join(page.get_text().split()) for page in document)
+            self.assertEqual(text.count("Лемма 1."), 2)
+            self.assertEqual(text.count("Лемма 2."), 1)
+            self.assertEqual(text.count("Теорема 1."), 1)
+            self.assertIn("Ссылки: 1, 2, 1.", text)
+            links = [link for page in document for link in page.get_links()
+                     if link["kind"] == pymupdf.LINK_GOTO]
+            self.assertEqual(len(links), 3)
+            self.assertEqual(len({(link["page"], round(link["to"].y, 2))
+                                  for link in links}), 3)
+
     def test_axiom_groups_and_references(self):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / "axioms.pdf"

@@ -143,6 +143,7 @@
     } else {
       counter(math.equation).update(0)
       counter(figure.where(kind: "theorem")).update(0)
+      counter(figure.where(kind: "lemma")).update(0)
       counter(figure.where(kind: "example")).update(0)
       context {
         let n = counter(heading).get()
@@ -164,6 +165,13 @@
       #strong[
         Теорема #number#if it.caption != none { [ (#it.caption.body)] }.
       ] #emph(it.body)
+    ])
+  }
+  show figure.where(kind: "lemma"): it => context {
+    set align(left)
+    let number = counter(figure.where(kind: "lemma")).at(it.location()).first()
+    block(width: 100%, above: 0.8em, below: 0.8em, breakable: true, [
+      #strong[Лемма #number.] #emph(it.body)
     ])
   }
   show figure.where(kind: "example"): it => context {

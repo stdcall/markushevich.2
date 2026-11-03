@@ -1,0 +1,35 @@
+{
+  "schema_version": 2,
+  "lean_toolchain": "leanprover/lean4:v4.35.0-rc2",
+  "mathlib_commit": "a218e50f981942cba4fd060faff7cae680805062",
+  "proofs": [
+    {
+      "file": "checks/lean/Kernel.lean",
+      "passages": [
+        "def:domain-sequence-kernel",
+        "pt:caratheodory-kernel-convergence"
+      ],
+      "required_olean": [
+        "Mathlib/Topology/Compactness/Compact.olean"
+      ],
+      "declarations": [
+        "Markushevich.Kernel.compact_eventually_subset",
+        "Markushevich.Kernel.image_eq_of_right_inverse",
+        "Markushevich.Kernel.inverse_image_eq"
+      ],
+      "source_mapping": {
+        "K": "The closed bounded subset F of the kernel in the finite complex plane.",
+        "G n": "The domain G_n, with natural indices shifted if necessary.",
+        "localInclusion": "Each point of F lies in the kernel and therefore has an open neighbourhood contained in all sufficiently late G_n.",
+        "A,B": "The subsequence kernel G̃_z₀ and the unit disk Δ.",
+        "f,g": "The limiting functions f̃ and φ̃."
+      },
+      "hypotheses": [
+        "hK is compactness of F; in the book it follows from closedness and boundedness by Heine–Borel.",
+        "mapsF and mapsG are the two image inclusions established before the Schwarz-lemma argument.",
+        "rightInverse is f̃(φ̃(w))=w on Δ, established by Schwarz's lemma. injectiveF follows from the preceding univalent-limit theorem and nonconstancy."
+      ],
+      "limitations": "Only the common eventual inclusion threshold for a compact set and the two set-image consequences of the right-inverse identity are proved. Construction of the kernel, Heine–Borel in the complex plane, analytic convergence, Rouché's theorem, Schwarz's lemma, nonconstancy, univalence of the limits and the full Carathéodory theorem are not formalized."
+    }
+  ]
+}

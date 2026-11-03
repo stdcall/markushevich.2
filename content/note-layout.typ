@@ -29,6 +29,15 @@
   if body.has("child") and contains-note(body.child) { return true }
   body.has("body") and contains-note(body.body)
 }
+#let note-run-text(body) = {
+  if body.func() in (footnote, metadata, math.equation) { "" } else if (
+    body.func() == text
+  ) { body.text } else if body.has("children") {
+    body.children.map(note-run-text).join()
+  } else if body.has("child") { note-run-text(body.child) } else if (
+    body.has("body")
+  ) { note-run-text(body.body) } else { "" }
+}
 #let sequence = [].func()
 #let heading-above(level, numbered: true) = if level == 2 { 7mm } else { 0.9em }
 #let keep-note-runs(body) = {
@@ -136,7 +145,10 @@
         stop += 1
       }
       let tail = sequence(children.slice(i + 1, stop))
-      if contains-note(tail) {
+      if (
+        contains-note(tail)
+          and note-run-text(tail).trim().clusters().len() <= 80
+      ) {
         result.push(block(
           width: 100%,
           spacing: auto,

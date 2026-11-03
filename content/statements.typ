@@ -16,6 +16,13 @@
   caption: name,
   body,
 )
+#let numbered-lemma(body) = figure(
+  kind: "lemma",
+  supplement: [Лемма],
+  numbering: "1",
+  caption: none,
+  body,
+)
 #let numbered-example(body) = figure(
   kind: "example",
   supplement: [Пример],

@@ -26,13 +26,21 @@
 <thm:montel-compactness>
 #metadata((kind: "external-target", volume: 1, number: "Витали"))
 <thm:vitali-convergence>
+#metadata((kind: "external-target", volume: 1, number: "(1.3:9)"))
+<eq:derivative-polar-radial>
+#metadata((kind: "external-target", volume: 1, number: "(1.3:10)"))
+<eq:derivative-polar-angular>
+#metadata((kind: "external-target", volume: 1, number: "Абеля"))
+<thm:abel-boundary-limit>
+#metadata((kind: "external-target", volume: 1, number: "7.3"))
+<pt:power-series-boundary-convergence>
+#metadata((kind: "external-target", volume: 1, number: "5.3"))
+<pt:power-series-fourier>
 
 #metadata((kind: "external-target", volume: 2, number: "3.5", deferred: true))
 <pt:boundary-prime-end-structure>
 #metadata((kind: "external-target", volume: 2, number: "3.6", deferred: true))
 <pt:boundary-correspondence-continuity>
-#metadata((kind: "external-target", volume: 2, number: "2", deferred: true))
-<sec:riemann-hilbert-univalent-functions>
 #metadata((kind: "external-target", volume: 2, number: "4", deferred: true))
 <sec:polynomial-approximation>
 #metadata((kind: "external-target", volume: 2, number: "6", deferred: true))

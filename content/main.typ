@@ -19,5 +19,8 @@
 #counter(heading).update((4,))
 #include "05-01a-analytic-mappings.typ"
 #include "05-01b-univalence-criteria.typ"
+#include "05-02a-riemann-hilbert.typ"
+#include "05-02b-area-distortion.typ"
+#include "05-02c-hilbert-slit-domains.typ"
 #include "80-bibliography.typ"
 #include "90-index.typ"
