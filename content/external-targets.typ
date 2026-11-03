@@ -63,8 +63,6 @@
 <sec:meromorphic-characteristic>
 #metadata((kind: "external-target", volume: 2, number: "5", deferred: true))
 <sec:monodromy-analytic-star>
-#metadata((kind: "external-target", volume: 2, number: "VII", deferred: true))
-<ch:entire-meromorphic-functions>
 #metadata((kind: "external-target", volume: 2, number: "VIII", deferred: true))
 <ch:riemann-surfaces>
 
