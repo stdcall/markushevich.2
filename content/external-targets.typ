@@ -45,10 +45,10 @@
 #metadata((kind: "external-target", volume: 1, number: "1.3"))
 <pt:dalambert-euler-conditions>
 
-#metadata((kind: "external-target", volume: 2, number: "4.4", deferred: true))
-<pt:mergelyan-polynomial-approximation>
 #metadata((kind: "external-target", volume: 2, number: "1.5", deferred: true))
 <pt:trigonometric-polynomial-approximation>
+#metadata((kind: "external-target", volume: 2, number: "3.1", deferred: true))
+<pt:harmonic-mean-value-characterization>
 #metadata((kind: "external-target", volume: 2, number: "6", deferred: true))
 <sec:bounded-type-boundary>
 #metadata((kind: "external-target", volume: 2, number: "7", deferred: true))

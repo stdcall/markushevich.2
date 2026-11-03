@@ -25,5 +25,6 @@
 #include "05-03a-accessible-boundary.typ"
 #include "05-03b-prime-end-correspondence.typ"
 #include "05-04a-polynomial-approximation.typ"
+#include "05-04b-mergelyan-theorem.typ"
 #include "80-bibliography.typ"
 #include "90-index.typ"
