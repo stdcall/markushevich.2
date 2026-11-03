@@ -45,6 +45,10 @@
   <bib:Privalov1937>
   #bib-entry[#bib-description("Natanson1957", mention: false, full: true)]
   <bib:Natanson1957>
+  #bib-entry[#bib-description("Fikhtengolts1966b", mention: false, full: true)]
+  <bib:Fikhtengolts1966b>
+  #bib-entry[#bib-description("JahnkeEmdeUndated", mention: false, full: true)]
+  <bib:JahnkeEmdeUndated>
   #heading(level: 2, numbering: none)[Дополнительная литература]
   <back:editorial-sources>
   #bib-entry[#bib-description("deBranges1985", mention: false, full: true)]

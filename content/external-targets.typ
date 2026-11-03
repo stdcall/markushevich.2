@@ -77,3 +77,6 @@
   message:
   "All chapters and the appendix must be present in the complete volume.",
 )
+
+#metadata((kind: "external-target", volume: 1, number: "1.2"))
+<pt:vitali-convergence-theorem>
