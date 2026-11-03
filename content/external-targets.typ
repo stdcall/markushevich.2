@@ -36,13 +36,21 @@
 <pt:power-series-boundary-convergence>
 #metadata((kind: "external-target", volume: 1, number: "5.3"))
 <pt:power-series-fourier>
+#metadata((kind: "external-target", volume: 1, number: "2.3"))
+<pt:runge-approximation>
+#metadata((kind: "external-target", volume: 1, number: "3.1"))
+<pt:cauchy-integral-formula>
+#metadata((kind: "external-target", volume: 1, number: "3.5"))
+<pt:generalized-cauchy-formula>
+#metadata((kind: "external-target", volume: 1, number: "1.3"))
+<pt:dalambert-euler-conditions>
 
-#metadata((kind: "external-target", volume: 2, number: "3.5", deferred: true))
-<pt:boundary-prime-end-structure>
-#metadata((kind: "external-target", volume: 2, number: "3.6", deferred: true))
-<pt:boundary-correspondence-continuity>
 #metadata((kind: "external-target", volume: 2, number: "4", deferred: true))
 <sec:polynomial-approximation>
+#metadata((kind: "external-target", volume: 2, number: "4.4", deferred: true))
+<pt:mergelyan-polynomial-approximation>
+#metadata((kind: "external-target", volume: 2, number: "1.5", deferred: true))
+<pt:trigonometric-polynomial-approximation>
 #metadata((kind: "external-target", volume: 2, number: "6", deferred: true))
 <sec:bounded-type-boundary>
 #metadata((kind: "external-target", volume: 2, number: "7", deferred: true))

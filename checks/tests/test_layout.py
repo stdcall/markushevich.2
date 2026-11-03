@@ -2,6 +2,7 @@
 
 import json
 from pathlib import Path
+import re
 import subprocess
 import sys
 import tempfile
@@ -306,6 +307,49 @@ class LayoutTests(unittest.TestCase):
             self.assertEqual(len(links), 3)
             self.assertEqual(len({(link["page"], round(link["to"].y, 2))
                                   for link in links}), 3)
+
+    def test_points_beginning_with_statements_and_wrapped_term_targets(self):
+        with tempfile.TemporaryDirectory(dir="/tmp") as directory:
+            output = Path(directory) / "statements.pdf"
+            typst("compile", "checks/fixtures/statement-point.typ", str(output))
+            document = pymupdf.open(output)
+            text = " ".join(document[0].get_text().split())
+            self.assertIn("3.2. Лемма 1. Первое утверждение.", text)
+            self.assertIn("3.3. Теорема. Утверждение без собственного номера.", text)
+            self.assertIn("3.4. Теорема 1. Утверждение с номером.", text)
+            self.assertEqual(text.count("3.2."), 1)
+            self.assertIn("Ссылки: 3.2; 1; 2; 3.3; 3.4; 3.5.", text)
+            links = [link for link in document[0].get_links()
+                     if link["kind"] == pymupdf.LINK_GOTO]
+            self.assertEqual(len(links), 6)
+            for index, phrase in ((0, "3.2."), (3, "3.3."), (4, "3.4.")):
+                rect = document[0].search_for(phrase)[0]
+                self.assertEqual(links[index]["page"], 0)
+                self.assertGreaterEqual(links[index]["to"].y, rect.y0 - 8.5)
+                self.assertLessEqual(links[index]["to"].y, rect.y1 + 1)
+            term = document[1].search_for("Определяемое")[0]
+            term_link = [link for link in document[1].get_links()
+                         if link["kind"] == pymupdf.LINK_GOTO][0]
+            self.assertEqual(term_link["page"], 1)
+            self.assertLess(abs(term_link["to"].y + 8 - term.y0), 1)
+            self.assertLess(abs(term_link["to"].x - term.x0), 1)
+
+    def test_long_proofs_keep_footnotes_with_their_markers(self):
+        fixture = "checks/fixtures/proof-with-footnote.typ"
+        notes = json.loads(typst("eval", '''query(metadata).filter(it =>
+          type(it.value) == dictionary and
+          it.value.at("kind", default: none) == "footnote-placement"
+        ).map(it => it.value)''', "--in", fixture, "--format", "json"))
+        self.assertEqual(len(notes), 3)
+        self.assertTrue(all(note["anchor-page"] == note["entry-page"]
+                            for note in notes))
+        with tempfile.TemporaryDirectory(dir="/tmp") as directory:
+            output = Path(directory) / "proof.pdf"
+            typst("compile", fixture, str(output))
+            document = pymupdf.open(output)
+            text = "\n".join(page.get_text() for page in document)
+            text = " ".join(re.sub("\u00ad\\s*", "", text).split())
+            self.assertEqual(text.count("Дальнейшее доказательство"), 54)
 
     def test_axiom_groups_and_references(self):
         with tempfile.TemporaryDirectory() as directory:

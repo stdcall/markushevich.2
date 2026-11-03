@@ -23,6 +23,16 @@
     full: true,
   )]
   <bib:Markushevich1945Basis>
+  #bib-entry[#bib-description("Keldysh1945", mention: false, full: true)]
+  <bib:Keldysh1945>
+  #bib-entry[#bib-description("Lavrentiev1934", mention: false, full: true)]
+  <bib:Lavrentiev1934>
+  #bib-entry[#bib-description("Mergelyan1952", mention: false, full: true)]
+  <bib:Mergelyan1952>
+  #bib-entry[#bib-description("Walsh1961", mention: false, full: true)]
+  <bib:Walsh1961>
+  #bib-entry[#bib-description("Aleksandrov1948", mention: false, full: true)]
+  <bib:Aleksandrov1948>
   #heading(level: 2, numbering: none)[Дополнительная литература]
   <back:editorial-sources>
   #bib-entry[#bib-description("deBranges1985", mention: false, full: true)]

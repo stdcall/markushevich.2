@@ -162,7 +162,8 @@ def check_page_references(document, metadata):
         value = record["value"]
         if not isinstance(value, dict) or value.get("kind") != "page-reference":
             continue
-        source, target = value["position"], value["target-position"]
+        source = value["position"] if "position" in value else record["position"]
+        target = value["target-position"]
         x, y = point_number(source["x"]), point_number(source["y"])
         expected_y = max(0, point_number(target["y"]) - 8) - 10
         links = document[source["page"] - 1].get_links()

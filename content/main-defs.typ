@@ -9,7 +9,27 @@
   ))
 }
 
-#let point() = heading(level: 3, outlined: false, supplement: none, [])
+#let point(statement: false) = heading(
+  level: 3,
+  outlined: false,
+  supplement: if statement { metadata((kind: "statement-point")) } else {
+    none
+  },
+  [],
+)
+#let pending-statement-point = state("pending-statement-point", none)
+#let statement-point-prefix() = context {
+  let data = pending-statement-point.get()
+  if data != none {
+    pending-statement-point.update(none)
+    if data.target != none {
+      metadata((kind: "heading-target", target: data.target))
+    }
+    [#box(strong(data.number + "."))<run-in-point-number>]
+    h(0.4em)
+  }
+}
+#let defined-term(target, body) = box([#metadata(none)#target#body])
 
 #let page-ref(body) = {
   set ref(form: "page")

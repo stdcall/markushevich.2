@@ -81,7 +81,8 @@ class BibliographyTests(unittest.TestCase):
             records = json.loads(run("eval", '''query(metadata).filter(it =>
               type(it.value) == dictionary and
               it.value.at("kind", default: none) == "page-reference"
-            ).map(it => it.value)''', "--in", "sample.typ", "--format", "json"))
+            ).map(it => it.value + (position: it.location().position(),))''',
+                "--in", "sample.typ", "--format", "json"))
             self.assertEqual(len(records), 2)
             self.assertEqual([r["target-position"]["page"] for r in records], [1, 2])
             for record in records:

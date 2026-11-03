@@ -1,12 +1,13 @@
 #import "numbering.typ": list-number
-#import "main-defs.typ": reference-target
+#import "main-defs.typ": reference-target, statement-point-prefix
+#import "note-layout.typ": contains-note
 
 #let named-statement(name, body) = block(
   width: 100%,
   above: 0.8em,
   below: 0.8em,
   breakable: true,
-  [#strong(name + ".") #emph(body)],
+  [#statement-point-prefix()#strong(name + ".") #emph(body)],
 )
 #let theorem(body) = named-statement("Теорема", body)
 #let numbered-theorem(body, name: none) = figure(
@@ -105,10 +106,17 @@
   numbering: (kind: "axiom", group: group),
   ..items.pos(),
 )
-#let proof(body) = block(
-  width: 100%,
-  above: 0.6em,
-  below: 0.6em,
-  breakable: true,
-  [_Доказательство._ #body],
-)
+#let proof(body) = if contains-note(body) {
+  parbreak()
+  v(0.6em, weak: true)
+  [_Доказательство._ #body]
+  parbreak()
+} else {
+  block(
+    width: 100%,
+    above: 0.6em,
+    below: 0.6em,
+    breakable: true,
+    [_Доказательство._ #body],
+  )
+}

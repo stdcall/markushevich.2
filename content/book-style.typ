@@ -1,5 +1,8 @@
 #import "numbering.typ": heading-number
-#import "main-defs.typ": object-location, reference-rules
+#import "main-defs.typ": (
+  object-location, pending-statement-point, reference-rules,
+  statement-point-prefix,
+)
 #import "note-layout.typ": contains-note, keep-note-runs
 
 #let prose-text(body) = {
@@ -147,12 +150,25 @@
       counter(figure.where(kind: "example")).update(0)
       context {
         let n = counter(heading).get()
-        if it.has("label") {
-          metadata((kind: "heading-target", target: it.label))
+        let statement = (
+          type(it.supplement) == content
+            and it.supplement.func() == metadata
+            and it.supplement.value == (kind: "statement-point")
+        )
+        if statement {
+          pending-statement-point.update((
+            target: it.fields().at("label", default: none),
+            number: n.slice(1, 3).map(str).join("."),
+          ))
+        } else {
+          pending-statement-point.update(none)
+          if it.has("label") {
+            metadata((kind: "heading-target", target: it.label))
+          }
+          [#box(strong(n.slice(1, 3).map(str).join(".") + "."))
+            <run-in-point-number>]
+          h(0.4em)
         }
-        [#box(strong(n.slice(1, 3).map(str).join(".") + "."))
-          <run-in-point-number>]
-        h(0.4em)
       }
     }
   }
@@ -162,8 +178,9 @@
       .at(it.location())
       .first()
     block(width: 100%, above: 0.8em, below: 0.8em, breakable: true, [
-      #strong[
-        Теорема #number#if it.caption != none { [ (#it.caption.body)] }.
+      #statement-point-prefix()#strong[Теорема #number#if it.caption != none {
+          [ (#it.caption.body)]
+        }.
       ] #emph(it.body)
     ])
   }
@@ -171,7 +188,7 @@
     set align(left)
     let number = counter(figure.where(kind: "lemma")).at(it.location()).first()
     block(width: 100%, above: 0.8em, below: 0.8em, breakable: true, [
-      #strong[Лемма #number.] #emph(it.body)
+      #statement-point-prefix()#strong[Лемма #number.] #emph(it.body)
     ])
   }
   show figure.where(kind: "example"): it => context {

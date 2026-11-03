@@ -52,11 +52,10 @@
     let shown = if pattern == none { str(folio.first()) } else {
       numbering(pattern, ..folio)
     }
-    pages.push(box(context {
+    pages.push(box({
       metadata((
         kind: "page-reference",
         target: "bib:" + key,
-        position: here().position(),
         target-position: position,
       ))
       link(
