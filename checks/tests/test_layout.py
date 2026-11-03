@@ -351,6 +351,27 @@ class LayoutTests(unittest.TestCase):
             text = " ".join(re.sub("\u00ad\\s*", "", text).split())
             self.assertEqual(text.count("Дальнейшее доказательство"), 54)
 
+    def test_statement_notes_and_short_cues_keep_pages_and_note_styles(self):
+        fixture = "checks/fixtures/statement-footnotes.typ"
+        notes = json.loads(typst("eval", '''query(footnote.entry).map(it => (
+          anchor: it.note.location().page(), entry: it.location().page()
+        ))''', "--in", fixture, "--format", "json"))
+        self.assertEqual(len(notes), 6)
+        self.assertTrue(all(note["anchor"] == note["entry"] for note in notes))
+        with tempfile.TemporaryDirectory(dir="/tmp") as directory:
+            output = Path(directory) / "notes.pdf"
+            typst("compile", fixture, str(output))
+            document = pymupdf.open(output)
+            spans = [span for page in document
+                     for block in page.get_text("dict")["blocks"]
+                     for line in block.get("lines", []) for span in line["spans"]]
+            roman = [span for span in spans if "Пояснение" in span["text"]]
+            italic = [span for span in spans if "Заглавие" in span["text"]]
+            self.assertEqual(len(roman), 3)
+            self.assertEqual(len(italic), 3)
+            self.assertTrue(all(not span["flags"] & 2 for span in roman))
+            self.assertTrue(all(span["flags"] & 2 for span in italic))
+
     def test_axiom_groups_and_references(self):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / "axioms.pdf"

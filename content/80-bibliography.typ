@@ -33,6 +33,10 @@
   <bib:Walsh1961>
   #bib-entry[#bib-description("Aleksandrov1948", mention: false, full: true)]
   <bib:Aleksandrov1948>
+  #bib-entry[#bib-description("Bernstein1912", mention: false, full: true)]
+  <bib:Bernstein1912>
+  #bib-entry[#bib-description("Bernstein1952", mention: false, full: true)]
+  <bib:Bernstein1952>
   #heading(level: 2, numbering: none)[Дополнительная литература]
   <back:editorial-sources>
   #bib-entry[#bib-description("deBranges1985", mention: false, full: true)]

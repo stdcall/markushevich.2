@@ -169,7 +169,27 @@
       }
       let run = sequence(children.slice(i, stop))
       if note-run-has-content(run) or contains-note(run) {
-        result.push(if resume-paragraph { resumed-paragraph(run) } else { run })
+        let paragraph = if resume-paragraph { resumed-paragraph(run) } else {
+          run
+        }
+        if (
+          contains-note(run)
+            and note-run-text(run).trim().clusters().len() <= 80
+            and note-run-text(run)
+              .trim()
+              .match(
+                regex("[.!?;][^\\p{L}\\p{N}]*$"),
+              )
+              == none
+        ) {
+          result.push(block(
+            width: 100%,
+            spacing: auto,
+            breakable: false,
+            paragraph,
+          ))
+          ended-paragraph = note-run-has-content(run)
+        } else { result.push(paragraph) }
         resume-paragraph = false
       } else {
         result.push(run)

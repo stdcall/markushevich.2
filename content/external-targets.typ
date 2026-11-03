@@ -45,8 +45,6 @@
 #metadata((kind: "external-target", volume: 1, number: "1.3"))
 <pt:dalambert-euler-conditions>
 
-#metadata((kind: "external-target", volume: 2, number: "4", deferred: true))
-<sec:polynomial-approximation>
 #metadata((kind: "external-target", volume: 2, number: "4.4", deferred: true))
 <pt:mergelyan-polynomial-approximation>
 #metadata((kind: "external-target", volume: 2, number: "1.5", deferred: true))

@@ -92,6 +92,7 @@
   set footnote(numbering: n => "*" * n + ")")
   set footnote.entry(clearance: 0.75em)
   show footnote.entry: it => {
+    set text(style: "normal")
     context metadata((
       kind: "footnote-placement",
       anchor-page: it.note.location().page(),
@@ -187,9 +188,16 @@
   show figure.where(kind: "lemma"): it => context {
     set align(left)
     let number = counter(figure.where(kind: "lemma")).at(it.location()).first()
-    block(width: 100%, above: 0.8em, below: 0.8em, breakable: true, [
-      #statement-point-prefix()#strong[Лемма #number.] #emph(it.body)
-    ])
+    if contains-note(it.body) {
+      parbreak()
+      v(0.8em, weak: true)
+      [#statement-point-prefix()#strong[Лемма #number.] #emph(it.body)]
+      parbreak()
+    } else {
+      block(width: 100%, above: 0.8em, below: 0.8em, breakable: true, [
+        #statement-point-prefix()#strong[Лемма #number.] #emph(it.body)
+      ])
+    }
   }
   show figure.where(kind: "example"): it => context {
     set block(breakable: true)
