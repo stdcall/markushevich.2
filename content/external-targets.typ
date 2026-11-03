@@ -44,6 +44,12 @@
 <pt:generalized-cauchy-formula>
 #metadata((kind: "external-target", volume: 1, number: "1.3"))
 <pt:dalambert-euler-conditions>
+#metadata((kind: "external-target", volume: 1, number: "4.5"))
+<pt:auxiliary-domain-properties>
+#metadata((kind: "external-target", volume: 1, number: "в)"))
+<prop:relatively-closed-open-domain>
+#metadata((kind: "external-target", volume: 1, number: "4.1"))
+<pt:uniform-function-series>
 
 #metadata((kind: "external-target", volume: 2, number: "1.5", deferred: true))
 <pt:trigonometric-polynomial-approximation>
