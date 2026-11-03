@@ -59,6 +59,9 @@
 #metadata((kind: "external-target", volume: 1, number: "4.1"))
 <pt:uniform-function-series>
 
+#metadata((kind: "external-target", volume: 1, number: "7.1"))
+<pt:power-series-expansion-methods>
+
 #metadata((kind: "external-target", volume: 2, number: "7", deferred: true))
 <sec:meromorphic-characteristic>
 #metadata((kind: "external-target", volume: 2, number: "5", deferred: true))
