@@ -32,5 +32,6 @@
 #include "06-01b-harmonic-dirichlet-green.typ"
 #include "06-02a-hydrodynamic-potentials.typ"
 #include "06-02b-joukowski-lift.typ"
+#include "06-03a-subharmonic-maximum.typ"
 #include "80-bibliography.typ"
 #include "90-index.typ"
