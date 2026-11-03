@@ -29,7 +29,7 @@
     h(0.4em)
   }
 }
-#let defined-term(target, body) = box([#metadata(none)#target#body])
+#let defined-term(body) = box(body)
 
 #let page-ref(body) = {
   set ref(form: "page")

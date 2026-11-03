@@ -22,15 +22,16 @@ $lambda(t')!=lambda(t'')$ при $t'!=t''$.
 #metadata(none) <def:curvilinear-half-interval>
 Мы будем говорить, что такая функция определяет _криволинейный полуинтервал_
 $gamma$. Значения $z=lambda(t)$ будем называть точками полуинтервала $gamma$,
-точку $z=lambda(alpha)=z_0$ — начальной его точкой, а #defined-term(
-  <def:half-interval-cluster-set>,
-)[множество] $E_gamma$ точек, предельных для всех возможных последовательностей
-$z_n=lambda(t_n)$, где $t_n->beta$, — _предельным множеством криволинейного
-полуинтервала_ $gamma$. Два криволинейных полуинтервала $gamma$ и
-$gamma':z=lambda(t), alpha<=t<beta$ и $z=lambda' lr((t')), alpha'<=t'<beta'$, мы
-будем отождествлять тогда и только тогда, когда существует непрерывная и
-возрастающая функция $t'=mu(t)$, преобразующая $[alpha,beta)$ в $[alpha',beta')$
-и $lambda(t)$ в $lambda' lr((t'))$.
+точку $z=lambda(alpha)=z_0$ — начальной его точкой, а #defined-term[#metadata(
+    none,
+  )<def:half-interval-cluster-set>множество] $E_gamma$ точек, предельных для
+всех возможных последовательностей $z_n=lambda(t_n)$, где $t_n->beta$, —
+_предельным множеством криволинейного полуинтервала_ $gamma$. Два криволинейных
+полуинтервала $gamma$ и $gamma':z=lambda(t), alpha<=t<beta$ и
+$z=lambda' lr((t')), alpha'<=t'<beta'$, мы будем отождествлять тогда и только
+тогда, когда существует непрерывная и возрастающая функция $t'=mu(t)$,
+преобразующая $[alpha,beta)$ в $[alpha',beta')$ и $lambda(t)$ в
+$lambda' lr((t'))$.
 #idx("Криволинейный полуинтервал", target: <def:curvilinear-half-interval>)
 #idx("Полуинтервал криволинейный", target: <def:curvilinear-half-interval>)
 #idx(

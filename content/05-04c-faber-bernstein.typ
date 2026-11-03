@@ -36,7 +36,7 @@ $
   [Phi(z)]^n=z^n+alpha_(n-1)^((n)) z^(n-1)+...+alpha_0^((n))
   +(alpha_(-1)^((n)))/z+...
 $
-#defined-term(<def:faber-polynomials>)[Многочлены]
+#defined-term[#metadata(none)<def:faber-polynomials>Многочлены]
 $ Phi_n lr((z))=z^n+alpha_(n-1)^((n)) z^(n-1)+...+alpha_0^((n)), $
 представляющие совокупности членов с неотрицательными степенями $z$ в
 лорановских разложениях функций $[Phi(z)]^n$, называются _многочленами Фабера_,
@@ -112,9 +112,10 @@ $
     При $n=0$ имеем $Phi_0 lr((z))=T_0 lr((z))=1$.
 
     Мы видим, что в случае, когда $K$ есть отрезок $[-1,+1]$, многочлены Фабера
-    совпадают с классическими #defined-term(
-      <def:chebyshev-polynomials>,
-    )[_многочленами Чебышева_], наименее уклоняющимися от нуля на этом отрезке.
+    совпадают с классическими #defined-term[#metadata(
+        none,
+      )<def:chebyshev-polynomials>_многочленами Чебышева_], наименее
+    уклоняющимися от нуля на этом отрезке.
     <prop:faber-interval-example>
     #idx("Чебышева многочлены", target: <def:chebyshev-polynomials>)
   ],

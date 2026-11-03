@@ -317,7 +317,7 @@ class LayoutTests(unittest.TestCase):
             document = pymupdf.open(output)
             text = " ".join(" ".join(page.get_text().split()) for page in document)
             self.assertEqual(text.count("Лемма 1."), 2)
-            self.assertEqual(text.count("Лемма 2."), 1)
+            self.assertEqual(text.count("Лемма 2 (основная)."), 1)
             self.assertEqual(text.count("Теорема 1."), 1)
             self.assertIn("Ссылки: 1, 2, 1.", text)
             links = [link for page in document for link in page.get_links()

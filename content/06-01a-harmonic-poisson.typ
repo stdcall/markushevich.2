@@ -62,18 +62,18 @@ $
 
 Дифференциальное уравнение с частными производными второго порядка
 $ (partial^2 u)/(partial x^2)+(partial^2 u)/(partial y^2)=0 $
-называется #defined-term(<def:laplace-equation>)[_уравнением_] _Лапласа_, а
-функции, обладающие непрерывными частными производными первого и второго
-порядков в некоторой области и являющиеся его решениями, называются
-#defined-term(<def:harmonic-function>)[_гармоническими_] в этой области
-функциями.
+называется #defined-term[#metadata(none)<def:laplace-equation>_уравнением_]
+_Лапласа_, а функции, обладающие непрерывными частными производными первого и
+второго порядков в некоторой области и являющиеся его решениями, называются
+#defined-term[#metadata(none)<def:harmonic-function>_гармоническими_] в этой
+области функциями.
 #idx("Лапласа уравнение", target: <def:laplace-equation>)
 #idx("Гармонические функции", target: <def:harmonic-function>)
 #idx("Функция", "гармоническая", target: <def:harmonic-function>)
 
 Две гармонические в области функции, связанные уравнениями Даламбера—Эйлера,
 называются
-#defined-term(<def:conjugate-harmonic-functions>)[_сопряженными_]
+#defined-term[#metadata(none)<def:conjugate-harmonic-functions>_сопряженными_]
 _гармоническими_ функциями. Пользуясь этими терминами, мы можем утверждать, что
 _действительная и мнимая части функции, аналитической в некоторой области,
 являются сопряженными гармоническими функциями в этой области_.
@@ -165,9 +165,9 @@ _Для того чтобы функция $f(z)$ была аналитичес�
     $x$ и $y$ функций через полярные координаты $r$ и $phi$. Если отсюда перейти
     к декартовым координатам, то каждый член ряда с $n>=0$ примет более сложный
     вид (а именно, представится в виде некоторого однородного многочлена
-    относительно $x-op("Re") a$ и $y-op("Im") a$ — #defined-term(
-      <def:harmonic-polynomials>,
-    )[_гармонического_] _многочлена степени $n$_).
+    относительно $x-op("Re") a$ и $y-op("Im") a$ — #defined-term[#metadata(
+        none,
+      )<def:harmonic-polynomials>_гармонического_] _многочлена степени $n$_).
     <prop:harmonic-laurent-example>
     #idx(
       "Гармонический многочлен степени n",
@@ -333,11 +333,11 @@ $
   R<=1/(limits(overline(lim))_(n->infinity)
   root(n, abs(alpha_n+i beta_n))).
 $
-#defined-term(<def:harmonic-power-series-characterization>)[Легко] видеть, что
-если $alpha_n$ и $beta_n$ — a priori заданные числа, удовлетворяющие последнему
-неравенству, то ряд @eq:harmonic-real-fourier-power-series определяет функцию,
-гармоническую внутри круга $K$. Чтобы убедиться в этом, достаточно заметить, что
-при выполнении указанного неравенства степенной ряд
+#defined-term[#metadata(none)<def:harmonic-power-series-characterization>Легко]
+видеть, что если $alpha_n$ и $beta_n$ — a priori заданные числа, удовлетворяющие
+последнему неравенству, то ряд @eq:harmonic-real-fourier-power-series определяет
+функцию, гармоническую внутри круга $K$. Чтобы убедиться в этом, достаточно
+заметить, что при выполнении указанного неравенства степенной ряд
 @eq:harmonic-analytic-power-expansion сходится в круге $K$ и, следовательно,
 представляет в нем аналитическую функцию, действительная часть которой и
 изображается данным рядом @eq:harmonic-real-fourier-power-series. Итак, _наличие
@@ -442,10 +442,10 @@ $abs(z-z_0)=rho<R$.
 $] <eq:poisson-conjugate-boundary-values>
 
 Интеграл, стоящий в правой части формулы @eq:poisson-harmonic-integral или
-@eq:poisson-conjugate-boundary-values, называется #defined-term(
-  <def:poisson-integral>,
-)[_интегралом_] _Пуассона_ соответствующей функции $u(rho,alpha)$ или
-$v(rho,alpha)$, а гармоническая функция
+@eq:poisson-conjugate-boundary-values, называется #defined-term[#metadata(
+    none,
+  )<def:poisson-integral>_интегралом_] _Пуассона_ соответствующей функции
+$u(rho,alpha)$ или $v(rho,alpha)$, а гармоническая функция
 $
   (rho^2-r^2)/(rho^2+r^2-2r rho cos(theta-alpha))
   =op("Re") lr(
@@ -453,7 +453,8 @@ $
       (rho e^(i alpha)-(z-z_0))]
   )
 $
-— #defined-term(<def:poisson-kernel>)[_ядром_] _интеграла Пуассона_.
+— #defined-term[#metadata(none)<def:poisson-kernel>_ядром_] _интеграла
+Пуассона_.
 #idx("Интеграл Пуассона", target: <def:poisson-integral>)
 #idx("Пуассона", "интеграл", target: <def:poisson-integral>)
 #idx("Интеграл Пуассона", "ядро", target: <def:poisson-kernel>)
@@ -664,7 +665,7 @@ $
     следует, что $u(r,theta)->infinity$ при $r->0$, а именно, к $+infinity$,
     если $a<0$, и к $-infinity$, если $a>0$. Точка $z=0$ называется в этом
     случае
-    #defined-term(<def:harmonic-logarithmic-pole>)[логарифмическим]
+    #defined-term[#metadata(none)<def:harmonic-logarithmic-pole>логарифмическим]
     полюсом гармонической функции, а член $a ln r$ — главной частью функции
     $u(r,theta)$ в окрестности логарифмического полюса.
     <prop:harmonic-logarithmic-singularity>

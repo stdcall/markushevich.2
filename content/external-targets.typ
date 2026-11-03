@@ -51,8 +51,6 @@
 #metadata((kind: "external-target", volume: 1, number: "4.1"))
 <pt:uniform-function-series>
 
-#metadata((kind: "external-target", volume: 2, number: "1.5", deferred: true))
-<pt:trigonometric-polynomial-approximation>
 #metadata((kind: "external-target", volume: 2, number: "3.1", deferred: true))
 <pt:harmonic-mean-value-characterization>
 #metadata((kind: "external-target", volume: 2, number: "2.4", deferred: true))

@@ -188,14 +188,17 @@
   show figure.where(kind: "lemma"): it => context {
     set align(left)
     let number = counter(figure.where(kind: "lemma")).at(it.location()).first()
+    let title = [Лемма #number#if it.caption != none {
+        [ (#it.caption.body)]
+      }.]
     if contains-note(it.body) {
       parbreak()
       v(0.8em, weak: true)
-      [#statement-point-prefix()#strong[Лемма #number.] #emph(it.body)]
+      [#statement-point-prefix()#strong(title) #emph(it.body)]
       parbreak()
     } else {
       block(width: 100%, above: 0.8em, below: 0.8em, breakable: true, [
-        #statement-point-prefix()#strong[Лемма #number.] #emph(it.body)
+        #statement-point-prefix()#strong(title) #emph(it.body)
       ])
     }
   }

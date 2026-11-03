@@ -12,11 +12,11 @@
 #numbered-theorem[Утверждение с номером.] <thm:direct-numbered>
 #point() <pt:ordinary-after-statements> Обычный текст. #numbered-lemma[Обычная
   последующая лемма.] <lem:ordinary-after-text>
-#defined-term(<def:native-term>)[Определение] относится к этому пункту. Ссылки:
-@pt:direct-lemma; @lem:direct-first; @lem:direct-second; @pt:direct-theorem;
-@pt:direct-numbered-theorem; @def:native-term.
+#defined-term[#metadata(none)<def:native-term>Определение] относится к этому
+пункту. Ссылки: @pt:direct-lemma; @lem:direct-first; @lem:direct-second;
+@pt:direct-theorem; @pt:direct-numbered-theorem; @def:native-term.
 #pagebreak()
-#block(width: 145pt)[Слова перед определением #defined-term(
-    <def:wrapped-term>,
-  )[Определяемое] продолжение.]
+#block(width: 145pt)[Слова перед определением #defined-term[#metadata(
+      none,
+    )<def:wrapped-term>Определяемое] продолжение.]
 Ссылка на термин: @def:wrapped-term.
