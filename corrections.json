@@ -1398,5 +1398,69 @@
     "original": "«причем $alpha=rho cos alpha< -delta$».",
     "corrected": "«причем $x=rho cos alpha< -delta$».",
     "reason": "В полярной записи z=ρ exp(iα) действительная часть равна x=ρ cosα; α обозначает аргумент и не является действительной координатой."
+  },
+  {
+    "id": "periodic-regular-lower-coefficient",
+    "target": "eq:periodic-regular-lower-expansion",
+    "location": "Глава VII, § 5; с. 330 издания 1968 года",
+    "original": "В первом регулярном разложении у нижнего конца полосы коэффициент при $t^(-k)$ записан как $beta_k$.",
+    "corrected": "Коэффициент $beta_(-k)$.",
+    "reason": "При подстановке t=exp(iζ) получается нижний показательный ряд с коэффициентом β₋ₖ. Такое же обозначение используется в последующих случаях б) и в); степень −k сохранена."
+  },
+  {
+    "id": "periodic-pole-lower-exponential-base",
+    "target": "eq:periodic-pole-lower-expansion",
+    "location": "Глава VII, § 5; с. 331 издания 1968 года",
+    "original": "В нижнем показательном ряде случая б) напечатано $beta_(-k)beta^(-i k zeta)$.",
+    "corrected": "$beta_(-k)e^(-i k zeta)$.",
+    "reason": "После подстановки t=exp(iζ) степень t⁻ᵏ становится exp(−ikζ), а не степенью β; коэффициент β₋ₖ сохранен."
+  },
+  {
+    "id": "periodic-essential-upper-coefficient",
+    "target": "eq:periodic-essential-upper-expansion",
+    "location": "Глава VII, § 5; с. 331 издания 1968 года",
+    "original": "В верхнем показательном ряде случая в) напечатан коэффициент $a_k$.",
+    "corrected": "Коэффициент $alpha_k$.",
+    "reason": "Коэффициент исходного ряда Лорана обозначен αₖ; коэффициенты Фурье aₖ вводятся позже и являются другими величинами."
+  },
+  {
+    "id": "periodic-fourier-integrated-index",
+    "target": "eq:periodic-fourier-orthogonality",
+    "location": "Глава VII, § 5; с. 332 издания 1968 года",
+    "original": "При почленном интегрировании напечатано $sum alpha_n integral exp((k-n)zeta i)dif zeta$.",
+    "corrected": "$sum alpha_k integral exp((k-n)zeta i)dif zeta$.",
+    "reason": "Индекс n фиксирован при извлечении коэффициента, а k является переменной суммирования. Экспоненциальный множитель и пределы интегрирования сохранены."
+  },
+  {
+    "id": "periodic-finite-laurent-exponent",
+    "target": "eq:periodic-finite-laurent-polynomial",
+    "location": "Глава VII, § 5; с. 335 издания 1968 года",
+    "original": "$F^*(t)=sum_(-[C])^([C])alpha_k t^(-k)$.",
+    "corrected": "$F^*(t)=sum_(-[C])^([C])alpha_k t^k$.",
+    "reason": "Показатель согласован с рядом Лорана (5.2:2) и непосредственно следующим показательным рядом с теми же коэффициентами. Пример F(ζ)=exp(iζ) дает F*(t)=t."
+  },
+  {
+    "id": "periodic-fourier-quotient-index",
+    "target": "eq:periodic-meromorphic-fourier-quotient",
+    "location": "Глава VII, § 5; с. 336 издания 1968 года",
+    "original": "В знаменателе частного рядов Фурье напечатано $B_s sin k zeta$.",
+    "corrected": "$B_k sin k zeta$.",
+    "reason": "Переменная суммирования k; остальные коэффициенты и следующие аналогичные формулы используют тот же индекс."
+  },
+  {
+    "id": "period-lattice-translation-index",
+    "target": "eq:period-lattice-reduction",
+    "location": "Глава VII, § 5; с. 326 издания 1968 года",
+    "original": "$Omega-(m_1 omega_1+m_1 omega_2)$.",
+    "corrected": "$Omega-(m_1 omega_1+m_2 omega_2)$.",
+    "reason": "Для перехода из сдвинутого параллелограмма в основной требуется вычесть m₁ω₁+m₂ω₂. Итоговое равенство и рисунок 42 уже верны."
+  },
+  {
+    "id": "period-strip-first-notation",
+    "target": "def:period-strip",
+    "location": "Глава VII, § 5; с. 329 издания 1968 года",
+    "original": "В первом именовании полосы периодов напечатан символ $gamma$.",
+    "corrected": "Символ $g$.",
+    "reason": "На следующей странице та же полоса во всех формулах обозначена g; заменено только первое имя, границы полосы сохранены."
   }
 ]

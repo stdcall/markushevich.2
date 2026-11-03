@@ -80,3 +80,6 @@
 
 #metadata((kind: "external-target", volume: 1, number: "1.2"))
 <pt:vitali-convergence-theorem>
+
+#metadata((kind: "external-target", volume: 1, number: "3.5"))
+<pt:exponential-mapping>
