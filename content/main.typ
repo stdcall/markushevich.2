@@ -39,5 +39,6 @@
 #include "06-06a-bounded-type-boundary.typ"
 #include "07-01a-entire-growth-order.typ"
 #include "07-01b-entire-indicator-picard.typ"
+#include "07-02a-weierstrass-products-zeros.typ"
 #include "80-bibliography.typ"
 #include "90-index.typ"
