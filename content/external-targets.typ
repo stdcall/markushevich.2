@@ -55,14 +55,14 @@
 <pt:trigonometric-polynomial-approximation>
 #metadata((kind: "external-target", volume: 2, number: "3.1", deferred: true))
 <pt:harmonic-mean-value-characterization>
+#metadata((kind: "external-target", volume: 2, number: "2.4", deferred: true))
+<pt:cylinder-circulatory-flow>
 #metadata((kind: "external-target", volume: 2, number: "6", deferred: true))
 <sec:bounded-type-boundary>
 #metadata((kind: "external-target", volume: 2, number: "7", deferred: true))
 <sec:meromorphic-characteristic>
 #metadata((kind: "external-target", volume: 2, number: "5", deferred: true))
 <sec:monodromy-analytic-star>
-#metadata((kind: "external-target", volume: 2, number: "VI", deferred: true))
-<ch:harmonic-hydromechanics>
 #metadata((kind: "external-target", volume: 2, number: "VII", deferred: true))
 <ch:entire-meromorphic-functions>
 #metadata((kind: "external-target", volume: 2, number: "VIII", deferred: true))

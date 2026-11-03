@@ -28,5 +28,6 @@
 #include "05-04b-mergelyan-theorem.typ"
 #include "05-04c-faber-bernstein.typ"
 #include "05-04d-area-orthogonal-polynomials.typ"
+#include "06-01a-harmonic-poisson.typ"
 #include "80-bibliography.typ"
 #include "90-index.typ"
