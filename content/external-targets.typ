@@ -1,4 +1,6 @@
 // Cross-volume references retain the first volume's numbering.
+#metadata((kind: "external-target", volume: 1, number: "4.9"))
+<pt:joukowski-mapping>
 #metadata((kind: "external-target", volume: 1, number: "I")) <ch:basic-concepts>
 #metadata((kind: "external-target", volume: 1, number: "II"))
 <ch:differentiability-elementary>

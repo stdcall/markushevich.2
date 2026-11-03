@@ -37,6 +37,12 @@
   <bib:Bernstein1912>
   #bib-entry[#bib-description("Bernstein1952", mention: false, full: true)]
   <bib:Bernstein1952>
+  #bib-entry[#bib-description("Kochin1963a", mention: false, full: true)]
+  <bib:Kochin1963a>
+  #bib-entry[#bib-description("Golubev1927", mention: false, full: true)]
+  <bib:Golubev1927>
+  #bib-entry[#bib-description("Privalov1937", mention: false, full: true)]
+  <bib:Privalov1937>
   #heading(level: 2, numbering: none)[Дополнительная литература]
   <back:editorial-sources>
   #bib-entry[#bib-description("deBranges1985", mention: false, full: true)]
