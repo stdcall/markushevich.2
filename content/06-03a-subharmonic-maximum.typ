@@ -470,7 +470,7 @@ $(zeta_1,zeta_2)$. Среди значений $op("Arg") zeta_1/zeta_2$ фун�
 $op("Arg") (zeta_1-z)/(zeta_2-z)$, удовлетворяющую условию
 $ v(0)=2beta. $
 
-#figure(two-constants-domain(), caption: none) <fig:two-constants-domain>
+#figure(two-constants-domain(), caption: []) <fig:two-constants-domain>
 
 Тогда все значения функции $v(z)$ внутри круга будут заключаться между $0$ и
 $2pi$, так как эта функция, непрерывно изменяясь от своего значения $2beta$,

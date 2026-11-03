@@ -59,8 +59,6 @@
 #metadata((kind: "external-target", volume: 1, number: "4.1"))
 <pt:uniform-function-series>
 
-#metadata((kind: "external-target", volume: 2, number: "5.1", deferred: true))
-<pt:bounded-type-functions>
 #metadata((kind: "external-target", volume: 2, number: "6", deferred: true))
 <sec:bounded-type-boundary>
 #metadata((kind: "external-target", volume: 2, number: "7", deferred: true))

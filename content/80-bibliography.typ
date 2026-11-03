@@ -43,6 +43,8 @@
   <bib:Golubev1927>
   #bib-entry[#bib-description("Privalov1937", mention: false, full: true)]
   <bib:Privalov1937>
+  #bib-entry[#bib-description("Natanson1957", mention: false, full: true)]
+  <bib:Natanson1957>
   #heading(level: 2, numbering: none)[Дополнительная литература]
   <back:editorial-sources>
   #bib-entry[#bib-description("deBranges1985", mention: false, full: true)]
