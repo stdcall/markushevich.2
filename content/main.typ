@@ -31,5 +31,6 @@
 #include "06-01a-harmonic-poisson.typ"
 #include "06-01b-harmonic-dirichlet-green.typ"
 #include "06-02a-hydrodynamic-potentials.typ"
+#include "06-02b-joukowski-lift.typ"
 #include "80-bibliography.typ"
 #include "90-index.typ"

@@ -55,8 +55,6 @@
 
 #metadata((kind: "external-target", volume: 2, number: "3.1", deferred: true))
 <pt:harmonic-mean-value-characterization>
-#metadata((kind: "external-target", volume: 2, number: "2.4", deferred: true))
-<pt:cylinder-circulatory-flow>
 #metadata((kind: "external-target", volume: 2, number: "6", deferred: true))
 <sec:bounded-type-boundary>
 #metadata((kind: "external-target", volume: 2, number: "7", deferred: true))
