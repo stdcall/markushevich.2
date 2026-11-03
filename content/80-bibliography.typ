@@ -49,4 +49,6 @@
   <back:editorial-sources>
   #bib-entry[#bib-description("deBranges1985", mention: false, full: true)]
   <bib:deBranges1985>
+  #bib-entry[#bib-description("Freitag2009", mention: false, full: true)]
+  <bib:Freitag2009>
 ]

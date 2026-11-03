@@ -62,6 +62,9 @@
 #metadata((kind: "external-target", volume: 1, number: "7.1"))
 <pt:power-series-expansion-methods>
 
+#metadata((kind: "external-target", volume: 1, number: "4.2"))
+<pt:trigonometric-partial-fractions>
+
 #metadata((kind: "external-target", volume: 2, number: "7", deferred: true))
 <sec:meromorphic-characteristic>
 #metadata((kind: "external-target", volume: 2, number: "5", deferred: true))

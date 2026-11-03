@@ -41,5 +41,6 @@
 #include "07-01b-entire-indicator-picard.typ"
 #include "07-02a-weierstrass-products-zeros.typ"
 #include "07-02b-hadamard-borel-genus.typ"
+#include "07-03a-meromorphic-partial-fractions.typ"
 #include "80-bibliography.typ"
 #include "90-index.typ"
