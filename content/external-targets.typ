@@ -67,8 +67,6 @@
 
 #metadata((kind: "external-target", volume: 2, number: "5", deferred: true))
 <sec:monodromy-analytic-star>
-#metadata((kind: "external-target", volume: 2, number: "VIII", deferred: true))
-<ch:riemann-surfaces>
 
 #assert(
   sys.inputs.at("stage", default: "draft") != "final",
