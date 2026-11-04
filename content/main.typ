@@ -63,5 +63,7 @@
 #include "08-06a-singularities-branch-boundary.typ"
 #include "08-06b-algebraic-functions.typ"
 #include "08-07a-reflection-schwarz-christoffel.typ"
+#include "08-07b-schwarz-christoffel-infinite-polygons.typ"
+#include "08-08a-modular-picard-julia.typ"
 #include "80-bibliography.typ"
 #include "90-index.typ"

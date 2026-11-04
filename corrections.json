@@ -2454,5 +2454,117 @@
     "original": "$(i=1,2)$",
     "corrected": "$(j=1,2)$",
     "reason": "Индекс в пояснении должен совпадать с индексами вершины и верхнего предела интеграла в двух уравнениях. Другая индексная буква в формуле не используется."
+  },
+  {
+    "id": "normalized-parallel-infinity-angles",
+    "target": "def:parallel-infinity-angle-coefficients",
+    "location": "VIII, §7, п.7.3; с.553–554",
+    "original": "$alpha_j=-pi$; $alpha_j=-2pi$",
+    "corrected": "$alpha_j=-1$; $alpha_j=-2$",
+    "reason": "Коэффициенты углов нормированы делением на число пи; вычеты логарифмической производной равны соответственно минус двум и минус трём."
+  },
+  {
+    "id": "interior-infinity-denominator-phi",
+    "target": "def:interior-infinity-logarithmic-derivative",
+    "location": "VIII, §7, п.7.3; с.555",
+    "original": "$frac(phi''(w),psi'(w))$",
+    "corrected": "$frac(phi''(w),phi'(w))$",
+    "reason": "В этом месте рассматривается логарифмическая производная производной отображающей функции; другая функция не вводится."
+  },
+  {
+    "id": "conjugate-infinity-pole",
+    "target": "eq:conjugate-infinity-logarithmic-pole",
+    "location": "VIII, §7, п.7.3; с.556",
+    "original": "$frac(-2,w-lr((overline(beta)))^2)$",
+    "corrected": "$frac(-2,w-overline(beta))$",
+    "reason": "Сопряжённый полюс находится в сопряжённой точке, как уже указано в тексте и следующей полной формуле."
+  },
+  {
+    "id": "mobius-transformed-product",
+    "target": "eq:schwarz-christoffel-vertex-at-infinity",
+    "location": "VIII, §7, п.7.3, первая строка (7.3:2); с.557",
+    "original": "$sum_(j=1)^n lr([(a_n-a_j)tau'-1])^(alpha_j-1)$",
+    "corrected": "$product_(j=1)^n lr([(a_n-a_j)tau'-1])^(alpha_j-1)$",
+    "reason": "Подстановка в произведение преобразует каждый множитель и сохраняет произведение; сумма в отдельном показателе степени сохраняется."
+  },
+  {
+    "id": "angle-sum-upper-limit",
+    "target": "eq:schwarz-christoffel-vertex-at-infinity",
+    "location": "VIII, §7, п.7.3, после (7.3:2); с.557",
+    "original": "$sum_(j=1)^a (alpha_j-1)=-2$",
+    "corrected": "$sum_(j=1)^n (alpha_j-1)=-2$",
+    "reason": "Суммирование ведётся по всем вершинам, число которых обозначено буквой эн."
+  },
+  {
+    "id": "mobius-old-variable",
+    "target": "def:polygon-prevertex-mobius-coordinate",
+    "location": "VIII, §7, п.7.3, перед (7.3:3); с.557",
+    "original": "$w'=frac(1,a_n-w')$",
+    "corrected": "$w'=frac(1,a_n-w)$",
+    "reason": "Справа должна стоять исходная переменная; это повторение ранее введённой дробно-линейной замены."
+  },
+  {
+    "id": "inverse-cayley-denominators",
+    "target": "eq:schwarz-christoffel-cayley-integral",
+    "location": "VIII, §7, п.7.3; с.557–558",
+    "original": "$frac(gamma-overline(gamma)zeta,1+zeta)$; $frac(gamma-overline(gamma)tau',1+tau')$",
+    "corrected": "$frac(gamma-overline(gamma)zeta,1-zeta)$; $frac(gamma-overline(gamma)tau',1-tau')$",
+    "reason": "Решение записанной дробно-линейной замены относительно исходной переменной даёт в обоих знаменателях разность."
+  },
+  {
+    "id": "disk-integral-basepoint-convergence",
+    "target": "def:schwarz-christoffel-integral-basepoint",
+    "location": "VIII, §7, п.7.3, после (7.3:4); с.558",
+    "original": "Здесь $zeta_0$ — какая-либо точка замкнутого единичного круга,",
+    "corrected": "Здесь и в следующей формуле $zeta_0$ — какая-либо точка замкнутого единичного круга, в которой интеграл сходится,",
+    "reason": "Обычный интеграл может расходиться у прообраза бесконечной вершины и в начале координат следующей формулы; сходящиеся граничные нижние пределы допустимы."
+  },
+  {
+    "id": "star-prevertex-endpoints",
+    "target": "eq:radial-star-prevertices",
+    "location": "VIII, §7, п.7.4; с.561",
+    "original": "$e^(-frac((2n-1)pi i,2n))$; $e^(-frac((2n-2)2pi i,2n))$; $e^(-frac((2n-1)pi i,2n))$",
+    "corrected": "$e^(-frac((4n-1)pi i,2n))$; $e^(-frac((2n-1)2pi i,2n))$; $e^(-frac((4n-1)pi i,2n))$",
+    "reason": "Перечисляются все четыре эн прообразов, попеременно с чётным и нечётным индексом; следующие сокращённые произведения уже имеют правильный вид."
+  },
+  {
+    "id": "boundary-infinity-exercise-reference",
+    "target": "pt:schwarz-christoffel-slit-examples",
+    "location": "VIII, §7, п.7.4, вводное упражнение; с.558",
+    "original": "(7.2:1) или (7.3:1)",
+    "corrected": "(7.2:1) или (7.3:2)",
+    "reason": "В указанных четырёх областях бесконечная точка граничная; вторая исходная ссылка ведёт к формуле для внутренней бесконечной точки, а нужная формула допускает бесконечный прообраз вершины."
+  },
+  {
+    "id": "parallel-infinity-exterior-power-exponent",
+    "target": "def:parallel-infinity-collinear-power",
+    "location": "Глава VIII, § 7, п. 7.3; с. 552 издания 1968 года",
+    "original": "Во втором преобразовании случая 1 напечатано $t=z^(-2)$.",
+    "corrected": "Восстановлено $t=z^(-1/2)$; первое преобразование $t=z^(-1)$ сохранено.",
+    "reason": "Для внешности круга с разрезом вдоль положительного луча ветвь обратного квадратного корня отображает область на полукруг. Обратная вторая степень отождествляет различные точки с аргументами пи, делённым на четыре, и пятью пи, делёнными на четыре, и потому не однолистна. Это совпадает с предыдущим преобразованием при коэффициенте угла, равном минус двум."
+  },
+  {
+    "id": "normal-family-montel-reference",
+    "target": "proof:normal-family-lift-compactness",
+    "location": "Глава VIII, § 8, п. 8.3; с. 567 издания 1968 года",
+    "original": "При обосновании компактности семейства дана ссылка на п. 2.1 главы IV.",
+    "corrected": "Ссылка направлена на теорему Монтеля в п. 1.1 главы IV.",
+    "reason": "Компактность равномерно ограниченного семейства установлена в п. 1.1. Пункт 2.1 главы IV посвящён рядам Лорана."
+  },
+  {
+    "id": "normal-family-fixed-basepoint-limits",
+    "target": "proof:normal-family-exceptional-basepoint-cases",
+    "location": "Глава VIII, § 8, п. 8.3; с. 569 издания 1968 года, три предельных условия",
+    "original": "В трёх предельных условиях напечатано $lim_(n->infinity) phi_n lr((z))=1$, $=0$ и $=infinity$.",
+    "corrected": "Во всех трёх условиях восстановлено значение $phi_n lr((z_0))$ в фиксированной точке $z_0$.",
+    "reason": "В рассматриваемом случае известна сходимость значений только в точке z₀. Именно эти три возможных предела разбираются далее; свободный аргумент z в преобразованиях функций сохраняется."
+  },
+  {
+    "id": "julia-tangent-circle-equality",
+    "target": "proof:julia-ray-tangent-circle",
+    "location": "Глава VIII, § 8, п. 8.4; с. 572 издания 1968 года",
+    "original": "Лучи названы касающимися окружности $abs(z-zeta)<epsilon$.",
+    "corrected": "В обозначении этой окружности восстановлено $abs(z-zeta)=epsilon$.",
+    "reason": "Касательные проведены к границе ранее выбранного открытого круга. Неравенство для самого круга сохраняется."
   }
 ]

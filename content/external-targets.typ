@@ -102,3 +102,12 @@
 
 #metadata((kind: "external-target", volume: 1, number: "в)"))
 <prop:morera-theorem>
+
+#metadata((kind: "external-target", volume: 1, number: "5.7"))
+<pt:logarithmic-slit-mapping>
+
+#metadata((kind: "external-target", volume: 1, number: "1.1"))
+<pt:analytic-function-compactness>
+
+#metadata((kind: "external-target", volume: 1, number: "Гурвица"))
+<thm:hurwitz-zero-count>
