@@ -96,3 +96,9 @@
 
 #metadata((kind: "external-target", volume: 1, number: "5.2"))
 <pt:ramified-series-inversion>
+
+#metadata((kind: "external-target", volume: 1, number: "5.5"))
+<pt:implicit-functions>
+
+#metadata((kind: "external-target", volume: 1, number: "в)"))
+<prop:morera-theorem>
