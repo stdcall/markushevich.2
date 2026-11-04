@@ -57,6 +57,8 @@
   <bib:Nevanlinna1941>
   #bib-entry[#bib-description("Hayman1966", mention: false, full: true)]
   <bib:Hayman1966>
+  #bib-entry[#bib-description("Aleksandrov1947", mention: false, full: true)]
+  <bib:Aleksandrov1947>
   #heading(level: 2, numbering: none)[Дополнительная литература]
   <back:editorial-sources>
   #bib-entry[#bib-description("deBranges1985", mention: false, full: true)]
