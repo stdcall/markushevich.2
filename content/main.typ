@@ -46,5 +46,6 @@
 #include "07-04b-gamma-asymptotics-stirling.typ"
 #include "07-05a-periodic-functions.typ"
 #include "07-06a-elliptic-basic-properties.typ"
+#include "07-06b-weierstrass-p-function.typ"
 #include "80-bibliography.typ"
 #include "90-index.typ"

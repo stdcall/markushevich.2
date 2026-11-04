@@ -176,7 +176,7 @@
   content((-radius * 0.58, -radius * 1.10), $G$)
   content((radius * 1.04, -radius * 0.68), $G$)
   content((-radius * 0.40, -radius * 0.28), $E$)
-  content((0, 0), $zeta_0$, anchor: "north")
+  content(cetz.vector.add((0, 0), (-0.18, -0.18)), $zeta_0$, anchor: "north")
   content(
     vadd(central(0.11), vmul(normal(0.11), curve-width * 0.50)),
     $z_1$,
@@ -195,7 +195,17 @@
   )
   content(vsub(central(0.39), vmul(normal(0.39), tube-width * 0.72)), $g$)
   content(central(0.62), $l$, anchor: "west")
-  content(vadd(central(0.78), vmul(normal(0.78), curve-width * 0.45)), $d$)
+  let domain-label = cetz.vector.add(
+    vadd(central(0.78), vmul(normal(0.78), curve-width * 0.45)),
+    (3.35, -1.06),
+  )
+  content(domain-label, $d$)
+  // The unheaded leader identifies the interior d of the closed curve gamma.
+  line(
+    cetz.vector.add(domain-label, (-1.6, 0)),
+    vadd(central(0.78), vmul(normal(0.78), curve-width * 0.53)),
+    stroke: 0.22pt,
+  )
   content((-radius * 0.50, 0), $4 delta$, anchor: "south")
   for p in ((0, 0), first-point, second-point) {
     circle(p, radius: 0.53, fill: white, stroke: 0.5pt)

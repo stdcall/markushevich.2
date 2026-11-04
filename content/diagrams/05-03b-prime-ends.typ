@@ -119,15 +119,35 @@
   content(polar-point(radius * 0.90, 90deg), $Delta^((n+1))$)
   content(polar-point(radius * 1.06, 18deg), $Sigma^((n))$, anchor: "west")
   content(polar-point(radius * 1.06, 64deg), $Sigma^((n+1))$, anchor: "south")
-  content(polar-point(radius * 0.82, 180deg), $delta_1^((n))$, anchor: "south")
-  content(polar-point(radius * 0.82, 3deg), $delta_2^((n))$, anchor: "south")
   content(
-    polar-point(radius * 0.78, 153deg),
+    cetz.vector.add(polar-point(radius * 0.82, 180deg), (-0.71, 0.88)),
+    $delta_1^((n))$,
+    anchor: "south",
+  )
+  content(
+    cetz.vector.add(polar-point(radius * 0.82, 3deg), (-3.53, -6.53)),
+    $delta_2^((n))$,
+    anchor: "south",
+  )
+  content(
+    cetz.vector.add(polar-point(radius * 0.78, 153deg), (-10.41, 6.00)),
     $delta_1^((n+1))$,
   )
   content(
-    polar-point(radius * 0.78, 43deg),
+    cetz.vector.add(polar-point(radius * 0.78, 43deg), (-10.41, -4.76)),
     $delta_2^((n+1))$,
+  )
+  // Thin unheaded label leader; the defining semi-interval is unchanged.
+  let label-start = (-24.7, 13.1)
+  let label-target = side(0.80, 153deg, -6deg, 0.5)
+  let label-direction = cetz.vector.norm(cetz.vector.sub(
+    label-target,
+    label-start,
+  ))
+  line(
+    label-start,
+    cetz.vector.sub(label-target, cetz.vector.scale(label-direction, 0.3)),
+    stroke: 0.22pt,
   )
   for data in levels {
     for a in (data.left, data.right) {
@@ -175,8 +195,12 @@
   )
   content((0, 0), $A$, anchor: "east")
   content((0, height), $B$, anchor: "east")
-  content(path(0.65), $gamma$, anchor: "west")
-  content((width * 0.045, height * 0.80), $gamma$, anchor: "west")
+  content(cetz.vector.add(path(0.65), (0.88, 1.76)), $gamma$, anchor: "west")
+  content(
+    cetz.vector.add((width * 0.045, height * 0.80), (1.59, 0.35)),
+    $gamma$,
+    anchor: "west",
+  )
 })
 
 #let cubic-point(a, b, c, d, t) = {
@@ -250,11 +274,19 @@
   line(b, (-18, height), (-18, -20), (width, -20), (width, height))
   line(..comb, (width, height))
   line(a, b)
-  content(a, $A$, anchor: "east")
+  content(cetz.vector.add(a, (1.06, -1.94)), $A$, anchor: "east")
   content(b, $B$, anchor: "south")
   content(c, $C$, anchor: "west")
-  content((width * 0.20, -height * 0.38), $g^((n))$)
-  content((width * 0.20, -height * 0.19), $g^((n+1))$)
+  content(
+    cetz.vector.add((width * 0.20, -height * 0.38), (0.00, -4.23)),
+    $g^((n))$,
+  )
+  content(
+    cetz.vector.add((width * 0.20, -height * 0.19), (0.18, 0.53)),
+    $g^((n+1))$,
+  )
+  // The outer-domain name is connected to its hatch band by an unheaded leader.
+  line((width * 0.20, -13.0), (width * 0.20, -10.3), stroke: 0.22pt)
   for p in (a, c) { circle(p, radius: 0.35, fill: white) }
 })
 
@@ -370,8 +402,8 @@
     ))
   }
   let arcs = (
-    (from: 4.0, to: 5.0, label: $Gamma'$),
-    (from: -4.2, to: -3.5, label: $Gamma''$),
+    (from: 4.0, to: 5.0, label: $Gamma'$, shift: (0.18, 0.53)),
+    (from: -4.2, to: -3.5, label: $Gamma''$, shift: (1.23, -0.53)),
   )
   for data in arcs {
     line(
@@ -395,7 +427,7 @@
     }
     let theta = (data.from + data.to) / 2
     let p = polar-point(display-radius(radius(theta)) - 1.7, theta * 1rad)
-    content(p, data.label)
+    content(cetz.vector.add(p, data.shift), data.label)
   }
   circle((0, 0), radius: 0.33, fill: white)
   let g-angle = 1.9
@@ -405,7 +437,10 @@
   )
   for (side, theta, label) in ((1, 4.1, $g_1$), (-1, 3.8, $g_2$)) {
     content(
-      project((radius(theta) + cross-radius(theta, side)) / 2, theta),
+      cetz.vector.add(
+        project((radius(theta) + cross-radius(theta, side)) / 2, theta),
+        if side == 1 { (1.94, 2.12) } else { (0, 0) },
+      ),
       label,
     )
   }
