@@ -51,10 +51,14 @@
   <bib:JahnkeEmdeUndated>
   #bib-entry[#bib-description("Kurosh1962", mention: false, full: true)]
   <bib:Kurosh1962>
+  #bib-entry[#bib-description("Suslov1944", mention: false, full: true)]
+  <bib:Suslov1944>
   #heading(level: 2, numbering: none)[Дополнительная литература]
   <back:editorial-sources>
   #bib-entry[#bib-description("deBranges1985", mention: false, full: true)]
   <bib:deBranges1985>
   #bib-entry[#bib-description("Freitag2009", mention: false, full: true)]
   <bib:Freitag2009>
+  #bib-entry[#bib-description("Whittaker1917", mention: false, full: true)]
+  <bib:Whittaker1917>
 ]
