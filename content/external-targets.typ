@@ -85,3 +85,8 @@
 
 #metadata((kind: "external-target", volume: 1, number: "4.10"))
 <pt:trigonometric-rational-functions>
+
+#metadata((kind: "external-target", volume: 1, number: "5.2"))
+<pt:radical-branches>
+#metadata((kind: "external-target", volume: 1, number: "5"))
+<sec:multivalued-branches>
