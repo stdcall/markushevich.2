@@ -56,5 +56,6 @@
 #include "08-01a-abstract-riemann-surfaces.typ"
 #include "08-02a-triangulation-internal-mappings.typ"
 #include "08-03a-proper-riemann-surfaces.typ"
+#include "08-04a-analytic-continuation-image.typ"
 #include "80-bibliography.typ"
 #include "90-index.typ"

@@ -211,12 +211,12 @@
     if contains-note(it.body) {
       parbreak()
       v(0.8em, weak: true)
-      [#strong[Пример #number.] #it.body]
+      [#statement-point-prefix()#strong[Пример #number.] #it.body]
       parbreak()
       v(0.8em, weak: true)
     } else {
       block(width: 100%, above: 0.8em, below: 0.8em, breakable: true, [
-        #strong[Пример #number.] #it.body
+        #statement-point-prefix()#strong[Пример #number.] #it.body
       ])
     }
   }

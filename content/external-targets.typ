@@ -90,3 +90,9 @@
 <pt:radical-branches>
 #metadata((kind: "external-target", volume: 1, number: "5"))
 <sec:multivalued-branches>
+
+#metadata((kind: "external-target", volume: 1, number: "6.3"))
+<pt:analytic-element-singularities>
+
+#metadata((kind: "external-target", volume: 1, number: "5.2"))
+<pt:ramified-series-inversion>
