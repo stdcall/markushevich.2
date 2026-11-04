@@ -50,5 +50,6 @@
 #include "07-06c-elliptic-inversion.typ"
 #include "07-06d-weierstrass-sigma-pendulum.typ"
 #include "07-06e-jacobi-theta-functions.typ"
+#include "07-06f-theta-representations-products.typ"
 #include "80-bibliography.typ"
 #include "90-index.typ"

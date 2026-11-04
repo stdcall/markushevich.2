@@ -1638,5 +1638,45 @@
     "original": "$(op(\"dn\") u)'=-k^2 op(\"sn\") u op(\"dn\") u$.",
     "corrected": "$(op(\"dn\") u)'=-k^2 op(\"sn\") u op(\"cn\") u$.",
     "reason": "Дифференцирование k² sn² u+dn² u=1 с учетом sn′ u=cn u·dn u дает dn′ u=−k² sn u·cn u. Тождество продолжается и через нули dn u."
+  },
+  {
+    "id": "jacobi-theta-argument-rescaling",
+    "target": "def:jacobi-theta-argument-rescaling",
+    "location": "Глава VII, §6; с.398 издания1968 года",
+    "original": "В переходе от аргумента $u$ к $v$ напечатано $v=v/(2K)$.",
+    "corrected": "Числитель заменён на $u$: $v=u/(2K)$.",
+    "reason": "Перед формулой (6.12:3) установлено u=2Kv."
+  },
+  {
+    "id": "theta-three-unit-period",
+    "target": "def:theta-three-exponential-argument",
+    "location": "Глава VII, §6; с.401 издания1968 года",
+    "original": "Функции $theta.alt_3 lr((v))$ приписан период $2pi$.",
+    "corrected": "Восстановлен период $1$.",
+    "reason": "При данной нормировке её ряд содержит множители exp(2πinv). Период 1 обеспечивает однозначность относительно t=exp(2πiv) и используется в дальнейшем выводе."
+  },
+  {
+    "id": "theta-three-product-second-factor",
+    "target": "def:theta-three-product-auxiliary",
+    "location": "Глава VII, §6; с.403 издания1968 года",
+    "original": "В первом произведении для $theta.alt_3 lr((v))=C nu(v)$ второй множитель напечатан как $1-q^(2m-1)e^(-2pi i v)$.",
+    "corrected": "Только этот минус заменён плюсом.",
+    "reason": "В определении ν(v) оба множителя имеют знак плюс. Та же правильная пара множителей стоит в последующей формуле (6.13:1)."
+  },
+  {
+    "id": "theta-product-constant-positive-sign",
+    "target": "def:theta-product-constant-sign",
+    "location": "Глава VII, §6; с.404 издания1968 года",
+    "original": "Перед произведением напечатано $theta.alt_3 lr((0))=1=C product_1^infinity lr((1+q^(2m-1)))^2$.",
+    "corrected": "Удалено лишнее $=1$; равенство тета-функции произведению сохранено.",
+    "reason": "Для 0<q<1 тета-ряд в нуле равен единице плюс сумма строго положительных членов. Поэтому тета-константа положительна; все множители произведения также положительны, что определяет положительный знак C."
+  },
+  {
+    "id": "sigma-product-normalizing-denominator",
+    "target": "def:sigma-product-normalization",
+    "location": "Глава VII, §6; с.405 издания1968 года",
+    "original": "Последнее звено цепочки нормировки напечатано как $C_1 C^2 pi$.",
+    "corrected": "Восстановлен знаменатель $2omega_1$: $frac(C_1 C^2 pi, 2omega_1)$.",
+    "reason": "Подстановка произведения C² сохраняет множитель 1/(2ω₁). Следующее равенство C₁=2ω₁/(πC²) также требует этого знаменателя."
   }
 ]
