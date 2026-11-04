@@ -59,6 +59,8 @@
   <bib:Hayman1966>
   #bib-entry[#bib-description("Aleksandrov1947", mention: false, full: true)]
   <bib:Aleksandrov1947>
+  #bib-entry[#bib-description("Borel1928", mention: false, full: true)]
+  <bib:Borel1928>
   #heading(level: 2, numbering: none)[Дополнительная литература]
   <back:editorial-sources>
   #bib-entry[#bib-description("deBranges1985", mention: false, full: true)]

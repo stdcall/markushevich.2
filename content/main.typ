@@ -58,5 +58,6 @@
 #include "08-03a-proper-riemann-surfaces.typ"
 #include "08-04a-analytic-continuation-image.typ"
 #include "08-05a-continuation-monodromy-star.typ"
+#include "08-05b-painleve-gap-summation.typ"
 #include "80-bibliography.typ"
 #include "90-index.typ"
