@@ -51,5 +51,7 @@
 #include "07-06d-weierstrass-sigma-pendulum.typ"
 #include "07-06e-jacobi-theta-functions.typ"
 #include "07-06f-theta-representations-products.typ"
+#include "07-07a-nevanlinna-characteristic-defects.typ"
+#include "07-07b-meromorphic-growth-factorization.typ"
 #include "80-bibliography.typ"
 #include "90-index.typ"

@@ -1678,5 +1678,197 @@
     "original": "Последнее звено цепочки нормировки напечатано как $C_1 C^2 pi$.",
     "corrected": "Восстановлен знаменатель $2omega_1$: $frac(C_1 C^2 pi, 2omega_1)$.",
     "reason": "Подстановка произведения C² сохраняет множитель 1/(2ω₁). Следующее равенство C₁=2ω₁/(πC²) также требует этого знаменателя."
+  },
+  {
+    "id": "nevanlinna-shift-positive-log",
+    "target": "eq:nevanlinna-shift-log-bound",
+    "location": "стр. 408",
+    "original": "$ln^+ abs(f(rho e^(i alpha))-A)<=ln^+ (abs(f)+abs(A))<=ln 2+ln abs(f(rho e^(i alpha)))+ln^+ abs(A)$",
+    "corrected": "$ln^+ abs(f(rho e^(i alpha))-A)<=ln^+ (abs(f)+abs(A))<=ln 2+ln^+ abs(f(rho e^(i alpha)))+ln^+ abs(A)$",
+    "reason": "В последнем слагаемом, зависящем от функции, нужна положительная часть логарифма. Для функции z/4 при радиусе один и значении ноль напечатанная правая часть отрицательна, а левая равна нулю."
+  },
+  {
+    "id": "nevanlinna-shifted-jensen-differential",
+    "target": "eq:nevanlinna-shifted-jensen-identity",
+    "location": "стр. 408",
+    "original": "$integral_0^rho frac(n(t,infinity)-n(0,infinity),t)+n(0,infinity)ln rho$",
+    "corrected": "$integral_0^rho frac(n(t,infinity)-n(0,infinity),t) dif t+n(0,infinity)ln rho$",
+    "reason": "В правом интеграле по числу полюсов пропущен дифференциал переменной интегрирования; в исходной симметричной формуле он присутствует."
+  },
+  {
+    "id": "nevanlinna-counting-nonnegativity-domain",
+    "target": "prop:nevanlinna-counting-sign",
+    "location": "стр. 409",
+    "original": "обе они являются неотрицательными",
+    "corrected": "первая из них неотрицательна, а вторая неотрицательна при $rho>=1$",
+    "reason": "При нуле функции в начале координат интегральная считающая функция содержит логарифм радиуса и может быть отрицательна ниже единицы. Для функции z и значения ноль она равна логарифму радиуса. Определение и область положительных радиусов сохранены."
+  },
+  {
+    "id": "nevanlinna-polynomial-full-circle",
+    "target": "eq:nevanlinna-polynomial-proximity-vanishes",
+    "location": "стр. 409",
+    "original": "$abs(f(rho e^(i alpha)))>=1$, $0<=alpha<=pi$",
+    "corrected": "$abs(f(rho e^(i alpha)))>=1$, $0<=alpha<=2pi$",
+    "reason": "Для обращения кругового среднего в нуль требуется условие на полной окружности, по которой берётся определяющий интеграл."
+  },
+  {
+    "id": "nevanlinna-infinity-mean-normalization",
+    "target": "eq:nevanlinna-infinity-proximity-counting",
+    "location": "стр. 410",
+    "original": "$1/2 integral_0^(2pi) ln^+ abs(f(rho e^(i alpha))) dif alpha=m(rho,infinity)$",
+    "corrected": "$1/(2pi) integral_0^(2pi) ln^+ abs(f(rho e^(i alpha))) dif alpha=m(rho,infinity)$",
+    "reason": "Пропущено число пи в нормирующем знаменателе среднего. Предыдущие формулы и последующий пример показательной функции используют полный коэффициент кругового среднего."
+  },
+  {
+    "id": "nevanlinna-rational-radius-argument",
+    "target": "eq:nevanlinna-rational-log-asymptotic",
+    "location": "стр. 413",
+    "original": "$ln abs(f(e^(i alpha)))=(p-q)ln rho+O(1)$",
+    "corrected": "$ln abs(f(rho e^(i alpha)))=(p-q)ln rho+O(1)$",
+    "reason": "В аргументе рациональной функции пропущен радиус. Для функции z напечатанная левая часть постоянна, тогда как правая растёт как логарифм радиуса."
+  },
+  {
+    "id": "nevanlinna-exponential-a-point-data",
+    "target": "eq:nevanlinna-exponential-a-points",
+    "location": "стр. 415",
+    "original": "$op(\"Ln\") A=ln abs(A)+i(arg a+2k pi)$; $n(t,A)~frac(2sqrt(t^2-(ln A)^2),2pi)~t/pi$",
+    "corrected": "$op(\"Ln\") A=ln abs(A)+i(arg A+2k pi)$; $n(t,A)~frac(2sqrt(t^2-(ln abs(A))^2),2pi)~t/pi$",
+    "reason": "Аргумент относится к тому же произвольному ненулевому значению, а длина хорды определяется действительной координатой, равной логарифму его модуля. Предшествующая правильная формула длины хорды сохранена."
+  },
+  {
+    "id": "nevanlinna-exponential-interior-sector",
+    "target": "eq:nevanlinna-exponential-uniform-sector",
+    "location": "стр. 415",
+    "original": "$abs(arg z)<pi/2<epsilon$ $(epsilon>0)$",
+    "corrected": "$abs(arg z)<pi/2-epsilon$ $(epsilon>0)$",
+    "reason": "Равномерное стремление показательной функции к бесконечности имеет место в угле с фиксированным положительным отступом от границ правой полуплоскости. Второй знак сравнения ошибочно напечатан вместо минуса."
+  },
+  {
+    "id": "nevanlinna-angular-zero-case",
+    "target": "eq:nevanlinna-generalized-exponential-arc-bound",
+    "location": "стр. 416",
+    "original": "$abs(g_n lr((z))-e^((2pi i j)/n) integral_0^rho e^(-t^n) dif t)<abs(integral_((2pi j)/n)^((2pi j)/n+alpha) exp(-rho^n cos n theta)rho dif theta)$",
+    "corrected": "$abs(g_n lr((z))-e^((2pi i j)/n) integral_0^rho e^(-t^n) dif t)<=abs(integral_((2pi j)/n)^((2pi j)/n+alpha) exp(-rho^n cos n theta)rho dif theta)$",
+    "reason": "При нулевом угловом отклонении обе части равны нулю; первый знак оценки должен допускать равенство. Угловые пределы и комплексный множитель сохранены."
+  },
+  {
+    "id": "nevanlinna-growing-sector-nonzero-point",
+    "target": "eq:nevanlinna-generalized-exponential-growth-polar",
+    "location": "стр. 418",
+    "original": "$z in overline(d)_(2j)$, $z=0$",
+    "corrected": "$z in overline(d)_(2j)$, $z!=0$",
+    "reason": "Полярное представление с положительным радиусом и определённым аргументом относится к ненулевым точкам сектора."
+  },
+  {
+    "id": "nevanlinna-elementary-angular-integral",
+    "target": "eq:nevanlinna-weierstrass-cell-arc-estimate",
+    "location": "стр. 422",
+    "original": "$I_j<=1/(2pi) integral_0^(gamma_j) frac(alpha^2,4/pi^2 dot alpha^2/4)dif alpha<frac(pi gamma_j,2)$",
+    "corrected": "$I_j<=1/(2pi) integral_0^(gamma_j) frac(alpha^2,4/pi^2 dot alpha^2/4)dif alpha=frac(pi gamma_j,2)$",
+    "reason": "Показанный элементарный интеграл равен последнему выражению точно: после сокращения подынтегральная функция постоянна, а её значение в нулевой точке устранимо."
+  },
+  {
+    "id": "nevanlinna-growing-sector-proof-scope",
+    "target": "eq:nevanlinna-generalized-exponential-radial-remainder",
+    "location": "стр. 418–419",
+    "original": "При $n abs(alpha)<=pi/2$: $abs(integral_1^z zeta^(-2n) exp(-zeta^n) dif zeta)<=integral_1^rho t^(-2n) exp(t^n cos n alpha) dif t$, затем $integral_1^rho t^(-2n) exp(t^n cos n alpha) dif t=o[rho^(-n+1) exp(rho^n cos n alpha)]$.",
+    "corrected": "При фиксированном $abs(alpha)<pi/(2n)$: $abs(integral_1^z zeta^(-2n) exp(-zeta^n) dif zeta)<=integral_1^rho t^(-2n) exp(t^n cos n alpha) dif t+O(1)$. Относительная асимптотика равномерна на замкнутых внутренних подсекторах. Переход к угловому среднему обоснован оценкой $abs(g_n lr((rho e^(i theta))))<=rho exp[rho^n max(-cos n theta,0)]$ при $rho>=1$ и отсечением малых окрестностей граничных лучей.",
+    "reason": "Нижняя точка комплексного интеграла лежит на действительной оси, поэтому соединяющая единичная дуга даёт ограниченный добавочный член. На граничных лучах относительная оценка остатка неверна. Глобальная радиальная оценка позволяет перейти от равномерной сходимости во внутренних подсекторах к прежней итоговой асимптотике среднего."
+  },
+  {
+    "id": "nevanlinna-standing-nonconstant-assumption",
+    "target": "def:nevanlinna-nonconstant-assumption",
+    "location": "стр. 406",
+    "original": "Пусть $f(z)$ — функция, мероморфная в круге $K$",
+    "corrected": "Пусть $f(z)$ — непостоянная функция, мероморфная в круге $K$",
+    "reason": "Для постоянной функции при совпадающем значении разность тождественно равна нулю: дискретное число точек данного значения и первый ненулевой коэффициент разности не определены. Уточнено общее предположение, необходимое для последующих определений и формулировки для всех значений."
+  },
+  {
+    "id": "nevanlinna-unit-circle-jensen-applicability",
+    "target": "eq:unit-circle-logarithmic-mean",
+    "location": "Глава VII, п. 7.4; с. 423–424 издания 1968 года",
+    "original": "Применяя формулу к функции $f(z)-e^(i theta.alt)$; при $abs(w)<=1$ применяя ее к функции $ln abs(zeta-w)$: $ln abs(w)-ln abs(w)=0$.",
+    "corrected": "Сначала $e^(i theta.alt)!=f(0)$; исключительное угловое значение учитывается предельным переходом. При $0<abs(w)<1$ формула применяется к аналитической функции $zeta-w$. При $w=0$ интегранд нулевой непосредственно, при $abs(w)=1$ используется предельный переход.",
+    "reason": "Для формулы Йенсена нужна исходная аналитическая функция, а не логарифм ее модуля. Напечатанное сокращение логарифмов не определено в нуле; граничные значения требуют предельного понимания. Уточнены связанные случаи применения без изменения итогового кругового тождества."
+  },
+  {
+    "id": "nevanlinna-double-mean-argument-separator",
+    "target": "eq:nevanlinna-unit-value-double-mean",
+    "location": "Глава VII, п. 7.4; с. 423 издания 1968 года",
+    "original": "$N(rho e^(i theta.alt))$",
+    "corrected": "$N(rho,e^(i theta.alt))$",
+    "reason": "Пропущена запятая между радиусом и значением функции в считающей функции двух аргументов. Соседние формулы используют те же два аргумента."
+  },
+  {
+    "id": "nevanlinna-positive-mean-differential",
+    "target": "eq:nevanlinna-averaged-positive-log",
+    "location": "Глава VII, п. 7.4; с. 424 издания 1968 года",
+    "original": "$1/(2pi) integral_0^(2pi) ln^+ abs(f(rho e^(i alpha)))$",
+    "corrected": "$1/(2pi) integral_0^(2pi) ln^+ abs(f(rho e^(i alpha))) dif alpha$",
+    "reason": "В круговом среднем пропущен дифференциал переменной интегрирования; определение среднего и предыдущая двойная формула его содержат."
+  },
+  {
+    "id": "nevanlinna-characteristic-right-derivative",
+    "target": "eq:characteristic-logarithmic-derivative",
+    "location": "Глава VII, п. 7.4; с. 424 издания 1968 года",
+    "original": "Производные по $ln rho$.",
+    "corrected": "Правые производные по $ln rho$.",
+    "reason": "Выпуклая функция может иметь угловые точки. Для функции z характеристика равна положительной части логарифма радиуса и не имеет двусторонней производной при радиусе один. Выбранный автором счет в замкнутом круге соответствует правой производной."
+  },
+  {
+    "id": "nevanlinna-poisson-jensen-growth-chain",
+    "target": "eq:entire-poisson-jensen-growth-bound",
+    "location": "Глава VII, п. 7.5; с. 427 издания 1968 года",
+    "original": "$-ln lr([rho^lambda/r^lambda product_1^(n(rho)) frac(rho,abs(a_k))])$; в следующем интеграле $ln^+ abs(f(e^(i alpha)))$.",
+    "corrected": "$-lambda ln frac(rho,r)-sum_1^(n(rho)) ln abs(frac(rho^2-overline(a)_k z,rho(z-a_k)))$; в следующем интеграле $ln^+ abs(f(rho e^(i alpha)))$.",
+    "reason": "Вне центра круга нужны настоящие неотрицательные члены функции Грина, зависящие от точки, а не центральная радиальная сумма Йенсена. В следующем интеграле также пропущен радиус. Восстановленная цепочка следует из исходной формулы Пуассона—Йенсена и сохраняет конечную оценку максимума модуля."
+  },
+  {
+    "id": "nevanlinna-tangent-uniform-positive-log",
+    "target": "eq:tangent-proximity-log-bound",
+    "location": "Глава VII, п. 7.5; с. 428 издания 1968 года",
+    "original": "$2rho sin alpha>ln frac(1,abs(op(\"tg\") lr((rho e^(i alpha)))-i))=2rho sin alpha+ln frac(1+e^(-2rho sin alpha),2)>2rho sin alpha-ln 2$.",
+    "corrected": "При $z=x+i y$, $A=frac(1,abs(op(\"tg\") z-i))=abs(1+e^(-2i z))/2$ и $y>=0$ имеем $0<=2y-ln^+ A<=ln 4$. При $y<=0$ имеем $ln^+ A=0$.",
+    "reason": "Треугольная оценка суммы комплексных экспонент ошибочно использована как точное равенство и нижняя граница. Положительная часть логарифма допускает равномерную ограниченную погрешность во всей верхней полуплоскости; это обосновывает прежнюю асимптотику кругового среднего, включая концы углового интервала."
+  },
+  {
+    "id": "meromorphic-reflected-term-real-radius",
+    "target": "eq:meromorphic-reflected-term-bound",
+    "location": "Глава VII, п. 7.6; с. 430 издания 1968 года",
+    "original": "$frac(abs(a_k),rho^2-abs(a_k)z)$",
+    "corrected": "$frac(abs(a_k),rho^2-abs(a_k)r)$",
+    "reason": "Средний знаменатель вещественной оценки должен быть положительной вещественной величиной. Уже данное условие на модуль точки позволяет заменить комплексную переменную радиусом ограничивающего круга."
+  },
+  {
+    "id": "meromorphic-boundary-integral-mean-normalization",
+    "target": "eq:meromorphic-boundary-integral-vanishing",
+    "location": "Глава VII, п. 7.6; с. 431 издания 1968 года",
+    "original": "$frac((q+1)!,pi(1-r/rho)^(q+2))frac(m(rho,infinity)+m(rho,0),rho^(q+1))<frac((q+1)!,pi(1-r/rho)^(q+1))frac(2T(rho)+O(1),rho^(q+1))$",
+    "corrected": "$frac(2(q+1)!,(1-r/rho)^(q+2))frac(m(rho,infinity)+m(rho,0),rho^(q+1))<=frac(2(q+1)!,(1-r/rho)^(q+2))frac(2T(rho)+O(1),rho^(q+1))$",
+    "reason": "При замене двух интегралов их круговыми средними потерян множитель два пи. В следующей границе также ошибочно уменьшен показатель степени знаменателя. Исправленная оценка по-прежнему стремится к нулю в силу выбора ранга."
+  },
+  {
+    "id": "meromorphic-canonical-quotient-constant-term",
+    "target": "eq:meromorphic-canonical-quotient",
+    "location": "Глава VII, п. 7.6; с. 432 издания 1968 года",
+    "original": "$exp lr((sum_1^q c_j z^j))$",
+    "corrected": "$exp lr((sum_0^q c_j z^j))$",
+    "reason": "Пропущен постоянный член многочлена. Коэффициенты уже определены локальным разложением, а оба показанных канонических произведения нормированы единицей в начале координат, поэтому постоянный множитель нельзя поглотить в них."
+  },
+  {
+    "id": "tangent-paired-product-first-pole-pair",
+    "target": "eq:tangent-canonical-product",
+    "location": "Глава VII, п. 7.6; с. 433 издания 1968 года",
+    "original": "В обоих знаменателях $product_1^infinity lr([1-frac(4z^2,(2j+1)^2 pi^2)])$.",
+    "corrected": "В обоих знаменателях $product_0^infinity lr([1-frac(4z^2,(2j+1)^2 pi^2)])$.",
+    "reason": "Положительная индексация пары полюсов должна начинаться с нуля, иначе пропущены два полюса с наименьшими модулями. Нижние границы числителей и предшествующее двустороннее произведение верны и сохранены."
+  },
+  {
+    "id": "rational-finite-product-pole-count",
+    "target": "eq:rational-finite-zero-pole-quotient",
+    "location": "Глава VII, п. 7.6; с. 435 издания 1968 года",
+    "original": "$product_1^(n_0) lr((1-z/b_k))$",
+    "corrected": "$product_1^(p_0) lr((1-z/b_k))$",
+    "reason": "Знаменатель содержит множители, соответствующие полюсам, поэтому его верхняя граница равна числу полюсов, а не числу нулей. Выделенный множитель начала координат и прежние списки ненулевых точек сохранены."
   }
 ]

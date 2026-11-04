@@ -65,8 +65,6 @@
 #metadata((kind: "external-target", volume: 1, number: "4.2"))
 <pt:trigonometric-partial-fractions>
 
-#metadata((kind: "external-target", volume: 2, number: "7", deferred: true))
-<sec:meromorphic-characteristic>
 #metadata((kind: "external-target", volume: 2, number: "5", deferred: true))
 <sec:monodromy-analytic-star>
 #metadata((kind: "external-target", volume: 2, number: "VIII", deferred: true))
@@ -83,3 +81,9 @@
 
 #metadata((kind: "external-target", volume: 1, number: "3.5"))
 <pt:exponential-mapping>
+
+#metadata((kind: "external-target", volume: 1, number: "4.1"))
+<pt:rational-functions>
+
+#metadata((kind: "external-target", volume: 1, number: "4.10"))
+<pt:trigonometric-rational-functions>

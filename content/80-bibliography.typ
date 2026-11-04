@@ -53,6 +53,10 @@
   <bib:Kurosh1962>
   #bib-entry[#bib-description("Suslov1944", mention: false, full: true)]
   <bib:Suslov1944>
+  #bib-entry[#bib-description("Nevanlinna1941", mention: false, full: true)]
+  <bib:Nevanlinna1941>
+  #bib-entry[#bib-description("Hayman1966", mention: false, full: true)]
+  <bib:Hayman1966>
   #heading(level: 2, numbering: none)[Дополнительная литература]
   <back:editorial-sources>
   #bib-entry[#bib-description("deBranges1985", mention: false, full: true)]
