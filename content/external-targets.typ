@@ -65,8 +65,8 @@
 #metadata((kind: "external-target", volume: 1, number: "4.2"))
 <pt:trigonometric-partial-fractions>
 
-#metadata((kind: "external-target", volume: 2, number: "5", deferred: true))
-<sec:monodromy-analytic-star>
+#metadata((kind: "external-target", volume: 1, number: "2.3"))
+<pt:cauchy-integral-proof>
 
 #assert(
   sys.inputs.at("stage", default: "draft") != "final",
