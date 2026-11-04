@@ -38,6 +38,10 @@ SAMPLE = '''#import "content/book-style.typ": book-style
   <bib:Cauchy1826Calcul>
   #bib-entry[#bib-description("Cauchy1826Exercices", mention: false, full: true)]
   <bib:Cauchy1826Exercices>
+  #bib-entry[#bib-description("Fantappie1930AnalyticFunctionals", mention: false, full: true)]
+  <bib:Fantappie1930AnalyticFunctionals>
+  #bib-entry[#bib-description("Markushevich1944ApproximationThesis", mention: false, full: true)]
+  <bib:Markushevich1944ApproximationThesis>
 ]
 '''
 
@@ -49,7 +53,8 @@ class BibliographyTests(unittest.TestCase):
             shutil.copytree(ROOT / "assets/fonts", root / "assets/fonts")
             (root / "content").mkdir()
             for name in ("book-style", "main-defs", "numbering", "note-layout",
-                         "bibliography-data", "bibliography-style"):
+                         "bibliography-data", "bibliography-style",
+                         "appendix-defs"):
                 shutil.copy(ROOT / f"content/{name}.typ", root / "content")
             for name in ("references.bib", "editorial.bib"):
                 shutil.copy(ROOT / "checks/fixtures/bibliography" / name, root / name)
@@ -72,6 +77,8 @@ class BibliographyTests(unittest.TestCase):
             self.assertIn("P. Appell, É. Goursat", text)
             self.assertIn("Ch. XIII, ch. XIV", text)
             self.assertIn("Язык: немецкий", text)
+            self.assertIn("Язык: итальянский", text)
+            self.assertIn("докторская диссертация", text)
             self.assertIn("Линейная алгебра и геометрия", text)
             self.assertIn("Première série", text)
             self.assertIn("с. 319–506", text)

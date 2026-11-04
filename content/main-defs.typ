@@ -1,4 +1,8 @@
-#import "numbering.typ": formula-number, list-number
+#import "numbering.typ": (
+  appendix-equations, appendix-mode, appendix-note-reference-tag,
+  appendix-point-counter, appendix-section-counter, appendix-theorem-number,
+  formula-number, list-number,
+)
 
 #let source(n, printed: none) = context {
   metadata((
@@ -92,7 +96,13 @@
   let supplement = element.supplement
   if type(supplement) == content and supplement.func() == metadata {
     let variant = supplement.value
-    if variant.kind == "equation-variant" {
+    if variant.kind == "appendix-equation" {
+      (
+        "("
+          + str(counter(appendix-equations).at(element.location()).first())
+          + ")"
+      )
+    } else if variant.kind == "equation-variant" {
       let base = query(variant.base).first()
       equation-number(base).slice(0, -1) + "′" * variant.primes + ")"
     } else if variant.kind == "letter-equation" {
@@ -182,6 +192,12 @@
 }
 
 #let object-location(element) = {
+  if element.func() == footnote {
+    let entries = query(footnote.entry).filter(entry => (
+      entry.note.location() == element.location()
+    ))
+    if entries.len() == 1 { return entries.first().location() }
+  }
   let anchors = if element.has("label") {
     query(metadata.where(value: (
       kind: "heading-target",
@@ -257,27 +273,75 @@
           shown,
         )
       })
+    } else if it.supplement == appendix-note-reference-tag {
+      assert(it.element.func() == footnote)
+      link(object-location(it.element), text(
+        weight: "semibold",
+        style: "normal",
+        numbering(
+          it.element.numbering,
+          ..counter(footnote).at(it.element.location()),
+        ),
+      ))
     } else if it.supplement not in (auto, none, []) {
       link(object-location(it.element), it.supplement)
     } else {
       let element = it.element
       let display = if element.func() == heading {
+        let tag = element.supplement
+        let kind = if type(tag) == content and tag.func() == metadata {
+          tag.value.at("kind", default: none)
+        } else { none }
         let n = counter(heading).at(element.location())
-        if element.level == 1 { numbering("I", n.first()) } else if (
+        if kind == "appendix-article" {
+          [Приложение]
+        } else if kind in ("appendix-section", "appendix-point") {
+          let section = numbering(
+            "I",
+            appendix-section-counter.at(object-location(element)).first(),
+          )
+          if kind == "appendix-section" { section } else {
+            (
+              section
+                + "."
+                + str(
+                  appendix-point-counter.at(object-location(element)).first(),
+                )
+            )
+          }
+        } else if element.level == 1 { numbering("I", n.first()) } else if (
           element.level == 2
         ) { str(n.at(1)) } else { n.slice(1, 3).map(str).join(".") }
       } else if element.func() == math.equation {
         equation-number(element)
       } else if element.func() == figure {
-        str(
-          counter(figure.where(kind: element.kind))
-            .at(element.location())
-            .first(),
-        )
+        if element.kind == "appendix-named-theorem" {
+          appendix-theorem-number(element)
+        } else {
+          str(
+            counter(figure.where(kind: element.kind))
+              .at(element.location())
+              .first(),
+          )
+        }
       } else if (
         element.func() == metadata and str(it.target).starts-with("def:")
       ) {
-        counter(heading).at(element.location()).slice(1, 3).map(str).join(".")
+        if appendix-mode.at(element.location()) {
+          let contexts = query(<appendix-definition-context>).filter(record => (
+            record.value.target == it.target
+          ))
+          assert(contexts.len() <= 1)
+          let section = if contexts.len() == 1 {
+            contexts.first().value.section
+          } else { appendix-section-counter.at(element.location()).first() }
+          let point = if contexts.len() == 1 {
+            contexts.first().value.point
+          } else { appendix-point-counter.at(element.location()).first() }
+          numbering("I", section) + "." + str(point)
+        } else {
+          counter(heading).at(element.location()).slice(1, 3).map(str).join(".")
+        }
       } else {
         return it
       }

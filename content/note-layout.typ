@@ -25,6 +25,9 @@
 #let contains-note(body) = {
   if type(body) != content { return false }
   if body.func() == footnote { return true }
+  if body.func() == metadata and body.value == "appendix-author-note" {
+    return true
+  }
   if body.has("children") and body.children.any(contains-note) { return true }
   if body.has("child") and contains-note(body.child) { return true }
   body.has("body") and contains-note(body.body)

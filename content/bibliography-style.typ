@@ -1,10 +1,12 @@
 #import "bibliography-data.typ": bibliography-data
 #import "main-defs.typ": bibliography-scope
+#import "numbering.typ": appendix-mode
 
 #let languages = (
   russian: "русский",
   english: "английский",
   french: "французский",
+  italian: "итальянский",
   german: "немецкий",
   romanian: "румынский",
 )
@@ -74,6 +76,7 @@
   [, #if entry.entrytype == "article" {
       quote(block: false, entry.title)
     } else { emph(entry.title) }]
+  if entry.entrytype == "thesis" and "type" in entry { [, #entry.type] }
   if "journaltitle" in entry { [, #emph(entry.journaltitle)] }
   if "subtitle" in entry { [. #entry.subtitle] }
   if "maintitle" in entry { [. #emph(entry.maintitle)] }
@@ -125,6 +128,8 @@
 )
 
 #let bibliography(body) = {
+  appendix-mode.update(false)
+  counter(footnote).update(0)
   pagebreak(weak: true)
   bibliography-scope.update(true)
   show figure.where(kind: "bibliography"): it => context {

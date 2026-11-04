@@ -1,4 +1,10 @@
-#import "numbering.typ": heading-number
+#import "numbering.typ": (
+  appendix-equations, appendix-family-state, appendix-mode,
+  appendix-named-theorems, appendix-note-counter, appendix-point-counter,
+  appendix-section-counter, appendix-theorem-family, appendix-theorem-number,
+  appendix-theorems, heading-number,
+)
+#import "appendix-defs.typ": appendix-definition-labels
 #import "main-defs.typ": (
   object-location, pending-statement-point, reference-rules,
   statement-point-prefix,
@@ -63,7 +69,9 @@
     margin: (x: 18mm, top: 20mm, bottom: 18mm),
     numbering: "1",
     number-align: center + bottom,
-    header: counter(footnote).update(0),
+    header: context {
+      if not appendix-mode.get() { counter(footnote).update(0) }
+    },
   )
   set text(
     font: "Libertinus Serif",
@@ -91,6 +99,22 @@
   set heading(numbering: heading-number)
   set footnote(numbering: n => "*" * n + ")")
   set footnote.entry(clearance: 0.75em)
+  show footnote: it => {
+    if it.numbering == "1)" and type(it.body) != label {
+      appendix-note-counter.step()
+      context {
+        for definition in appendix-definition-labels(it.body) {
+          [#metadata((
+            kind: "appendix-definition-context",
+            target: definition,
+            section: appendix-section-counter.at(it.location()).first(),
+            point: appendix-point-counter.at(it.location()).first(),
+          ))<appendix-definition-context>]
+        }
+      }
+    }
+    it
+  }
   show footnote.entry: it => {
     set text(style: "normal")
     context metadata((
@@ -110,11 +134,32 @@
   show regex("н\\. э\\."): [н.~э.]
   show regex("-[а-яё]{1,3}\\b"): it => it.text.replace("-", "‑")
   show heading.where(level: 1): it => {
-    if it.numbering != none { pagebreak(weak: true) }
+    let appendix = (
+      type(it.supplement) == content
+        and it.supplement.func() == metadata
+        and it.supplement.value.at("kind", default: none) == "appendix-article"
+    )
+    if appendix {
+      appendix-section-counter.update(0)
+      appendix-point-counter.update(0)
+      appendix-note-counter.update(0)
+      counter(footnote).update(0)
+      counter(appendix-equations).update(0)
+      counter(appendix-theorems).update(0)
+      counter(appendix-named-theorems).update(0)
+      appendix-theorem-family.update(0)
+      appendix-family-state.update(none)
+      appendix-mode.update(true)
+    }
+    if it.numbering != none or appendix { pagebreak(weak: true) }
     set par(first-line-indent: 0pt, justify: false)
     block(width: 100%, above: 9mm, below: 8mm, align(center, [
       #if it.has("label") {
         metadata((kind: "heading-target", target: it.label))
+      }
+      #if appendix {
+        text(size: 11pt, weight: "semibold")[Приложение]
+        linebreak()
       }
       #if it.numbering != none {
         text(size: 11pt)[Глава #context numbering(
@@ -127,6 +172,18 @@
     ]))
   }
   show heading.where(level: 2): it => {
+    if (
+      type(it.supplement) == content
+        and it.supplement.func() == metadata
+        and type(it.supplement.value) == dictionary
+        and it.supplement.value.at("kind", default: none) == "appendix-section"
+    ) {
+      appendix-section-counter.step()
+      appendix-point-counter.update(0)
+      if it.supplement.value.reset-equations {
+        counter(appendix-equations).update(0)
+      }
+    }
     set par(first-line-indent: 0pt, justify: false)
     block(width: 100%, above: 7mm, below: 5mm, sticky: true, align(center, [
       #if it.has("label") {
@@ -139,7 +196,30 @@
     ]))
   }
   show heading.where(level: 3): it => {
-    if it.numbering == none {
+    let appendix = (
+      type(it.supplement) == content
+        and it.supplement.func() == metadata
+        and it.supplement.value.at("kind", default: none) == "appendix-point"
+    )
+    if appendix {
+      appendix-point-counter.step()
+      context {
+        let number = str(appendix-point-counter.get().first())
+        if it.supplement.value.at("statement", default: false) {
+          pending-statement-point.update((
+            target: it.fields().at("label", default: none),
+            number: number,
+          ))
+        } else {
+          pending-statement-point.update(none)
+          if it.has("label") {
+            metadata((kind: "heading-target", target: it.label))
+          }
+          [#box(strong(number + "."))<run-in-point-number>]
+          h(0.4em)
+        }
+      }
+    } else if it.numbering == none {
       set par(first-line-indent: 0pt, justify: false)
       block(width: 100%, above: 1em, below: 0.5em, sticky: true, strong(
         it.body,
@@ -184,6 +264,41 @@
         }.
       ] #emph(it.body)
     ])
+  }
+  show figure.where(kind: "appendix-theorem"): it => context {
+    set align(left)
+    let number = counter(figure.where(kind: "appendix-theorem"))
+      .at(it.location())
+      .first()
+    let title = [Теорема #number#if it.caption != none {
+        [ (#it.caption.body)]
+      }.]
+    if contains-note(it.body) {
+      parbreak()
+      v(0.8em, weak: true)
+      [#statement-point-prefix()#strong(title) #emph(it.body)]
+      parbreak()
+    } else {
+      block(width: 100%, above: 0.8em, below: 0.8em, breakable: true, [
+        #statement-point-prefix()#strong(title) #emph(it.body)
+      ])
+    }
+  }
+  show figure.where(kind: "appendix-named-theorem"): it => context {
+    set align(left)
+    let title = [Теорема #appendix-theorem-number(it)#if it.caption != none {
+        [ (#it.caption.body)]
+      }.]
+    if contains-note(it.body) {
+      parbreak()
+      v(0.8em, weak: true)
+      [#statement-point-prefix()#strong(title) #emph(it.body)]
+      parbreak()
+    } else {
+      block(width: 100%, above: 0.8em, below: 0.8em, breakable: true, [
+        #statement-point-prefix()#strong(title) #emph(it.body)
+      ])
+    }
   }
   show figure.where(kind: "lemma"): it => context {
     set align(left)

@@ -2566,5 +2566,157 @@
     "original": "Лучи названы касающимися окружности $abs(z-zeta)<epsilon$.",
     "corrected": "В обозначении этой окружности восстановлено $abs(z-zeta)=epsilon$.",
     "reason": "Касательные проведены к границе ранее выбранного открытого круга. Неравенство для самого круга сохраняется."
+  },
+  {
+    "id": "appendix-compact-open-convergence",
+    "target": "def:appendix-analytic-function-space",
+    "location": "Приложение, п. I.1; с. 574 издания 1968 года",
+    "original": "на каждом замкнутом множестве точек круга",
+    "corrected": "на каждом компакте круга",
+    "reason": "Уточнён класс множеств для равномерной сходимости, в том числе при бесконечном радиусе. На неограниченных замкнутых множествах утверждение неверно."
+  },
+  {
+    "id": "appendix-functional-bound-nonstrict",
+    "target": "eq:appendix-functional-continuity-bound",
+    "location": "Приложение, п. I.2; с. 575 издания 1968 года",
+    "original": "$abs(L(f))<M_r lr((f)) sum_n frac(abs(l_n),r^n)$.",
+    "corrected": "$abs(L(f))<=M_r lr((f)) sum_n frac(abs(l_n),r^n)$.",
+    "reason": "Оценка Коши и неравенство треугольника дают нестрогий знак; равенство возможно, например для нулевой функции."
+  },
+  {
+    "id": "appendix-fixed-functional-index",
+    "target": "prop:appendix-dual-coefficient-characterization",
+    "location": "Приложение, п. I.2; с. 575 издания 1968 года",
+    "original": "$L_n lr((f))->0$.",
+    "corrected": "$L(f)→0$.",
+    "reason": "В этом рассуждении рассматривается один фиксированный функционал L; индекс n относится к его коэффициентам."
+  },
+  {
+    "id": "appendix-coefficient-root-indices",
+    "target": "eq:appendix-biorthogonal-functional-series",
+    "location": "Приложение, п. I.2 и I.7; с. 575, 578 издания 1968 года",
+    "original": "В двух формулах п. I.2 и в условии (7) напечатаны квадратные корни без показателей.",
+    "corrected": "Восстановлены показатели n, n и j соответственно.",
+    "reason": "Условия непрерывности функционалов содержат верхние пределы корней степени, равной индексу коэффициента."
+  },
+  {
+    "id": "appendix-functional-root-limit-endpoint",
+    "target": "eq:appendix-dual-coefficient-necessity",
+    "location": "Приложение, п. I.2; с. 575 издания 1968 года",
+    "original": "Предел корней выбранной подпоследовательности $>R$.",
+    "corrected": "Предел корней выбранной подпоследовательности $≥R$.",
+    "reason": "Из верхнего предела, не меньшего R, следует возможность выбрать подпоследовательность с пределом, не меньшим R. Случай равенства также даёт требуемое противоречие."
+  },
+  {
+    "id": "appendix-derivative-coordinate-parentheses",
+    "target": "eq:appendix-partial-sum-biorthogonals",
+    "location": "Приложение, п. I.8; с. 578 издания 1968 года",
+    "original": "В первом слагаемом $frac(f^n lr((0)),n !)$.",
+    "corrected": "В первом слагаемом $frac(f^((n)) lr((0)),n !)$.",
+    "reason": "Имеется в виду n-я производная, а не степень значения функции. Второе слагаемое уже содержит скобки производной."
+  },
+  {
+    "id": "appendix-shifted-basis-class-c-example",
+    "target": "ex:appendix-broad-basis-divergent-expansion",
+    "location": "Приложение, п. I.9; с. 579 издания 1968 года",
+    "original": "При произвольном $α≠0$, $|α|<1$ функция $1/(1-z)$ отнесена к классу C.",
+    "corrected": "Для этого примера дополнительно выбрано $0<α<1$.",
+    "reason": "При отрицательном вещественном α ряд этой функции с центром α может сходиться во всём единичном круге. Положительный α сохраняет требуемый пример класса C; общее определение сдвинутого базиса не ограничивается."
+  },
+  {
+    "id": "appendix-ordinary-basis-definition-reference",
+    "target": "pt:appendix-basis-expansion-problem",
+    "location": "Приложение, п. I.10; с. 580 издания 1968 года",
+    "original": "Ссылка «см. выше п. 1».",
+    "corrected": "Ссылка на п. I.3.",
+    "reason": "Задача о единственном сходящемся базисном разложении сформулирована в п. I.3; п. I.1 задаёт пространство и топологию."
+  },
+  {
+    "id": "appendix-multiplier-image-symbol",
+    "target": "prop:appendix-finite-multiplier-range",
+    "location": "Приложение, п. II.2; с. 582 издания 1968 года",
+    "original": "Множество O в утверждении о функциях, аналитических в замкнутом круге радиуса P.",
+    "corrected": "Множество Ω в том же утверждении.",
+    "reason": "В этом абзаце описывается образ функционалов в переменной ζ, то есть Ω; O является множеством функций другой переменной."
+  },
+  {
+    "id": "appendix-multiplier-integral-coefficients-differential",
+    "target": "eq:appendix-entire-multiplier-integral",
+    "location": "Приложение, п. II.2; с. 582 издания 1968 года",
+    "original": "В интегральном ядре коэффициенты $a^n$; дифференциал отсутствует.",
+    "corrected": "В интегральном ядре коэффициенты $a_n$; восстановлен дифференциал $d z$.",
+    "reason": "Интегральное представление использует последовательность коэффициентов функционала и интегрирование по переменной z. Обе неточности относятся к одной формуле."
+  },
+  {
+    "id": "appendix-entire-multiplier-range-symbol",
+    "target": "prop:appendix-entire-multiplier-range",
+    "location": "Приложение, п. II.2; с. 582 издания 1968 года",
+    "original": "«функции класса суть целые функции…».",
+    "corrected": "«функции класса Ω суть целые функции…».",
+    "reason": "Восстановлено обозначение описываемого множества функций, введённое непосредственно перед этим."
+  },
+  {
+    "id": "appendix-relative-completeness-set-inclusion",
+    "target": "def:appendix-relative-complete-system",
+    "location": "Приложение, п. II.3; с. 583 издания 1968 года",
+    "original": "Множество O «принадлежит замкнутой линейной оболочке».",
+    "corrected": "Множество O «содержится в замкнутой линейной оболочке».",
+    "reason": "Относительная полнота означает включение множества O в замыкание линейной оболочки системы."
+  },
+  {
+    "id": "appendix-projection-residual-argument",
+    "target": "eq:appendix-duality-positive-residual",
+    "location": "Приложение, п. II.4; с. 584 издания 1968 года",
+    "original": "В положительной норме остатка $tilde(f)(r e^(i θ))$.",
+    "corrected": "В том же месте $tilde(f)(θ)$.",
+    "reason": "Ортогональная проекция определена как функция параметра θ; исправление согласует остаток с её определением и последующими скалярными произведениями."
+  },
+  {
+    "id": "appendix-generating-functional-domain",
+    "target": "pt:appendix-universal-kernel-construction",
+    "location": "Приложение, п. II.6; с. 586 издания 1968 года",
+    "original": "Единственность функционалов на всём пространстве $E_R$.",
+    "corrected": "Единственность функционалов на всём пространстве $E_P$.",
+    "reason": "Функционалы Λ действуют по переменной ζ в пространстве E_P. Утверждение о полноте порождённых функций в E_R сохраняется."
+  },
+  {
+    "id": "index-broad-basis-original-locator",
+    "target": "def:appendix-broad-analytic-basis",
+    "location": "Предметный указатель, статья «Базис в широком смысле слова»; с. 621 издания 1968 года",
+    "original": "Указана страница 570.",
+    "corrected": "Указана страница 579.",
+    "reason": "Определение базиса в широком смысле дано в п. I.9 приложения на странице 579. Страница 570 посвящена доказательству большой теоремы Пикара."
+  },
+  {
+    "id": "bibliography-stoilow-translator",
+    "target": "bib:Stoilow1962b",
+    "location": "Литература ко второму тому, I, № 3, стр. 618",
+    "original": "И. Бернштейна",
+    "corrected": "И. Берштейна",
+    "reason": "Каталожная запись русского тома II 1962 года называет переводчика И. Берштейна."
+  },
+  {
+    "id": "bibliography-hurwitz-translator-initial",
+    "target": "bib:Hurwitz1933",
+    "location": "Литература ко второму тому, II Д, № 2, стр. 619",
+    "original": "Н. В. Икорникова",
+    "corrected": "Ю. В. Икорникова",
+    "reason": "Каталожная запись русского издания 1933 года подтверждает инициал Ю. Фамилия Икорников сохранена."
+  },
+  {
+    "id": "bibliography-appell-lacour-author",
+    "target": "bib:AppellLacour1922",
+    "location": "Литература ко второму тому, II Д, № 4, стр. 620",
+    "original": "Appel P.",
+    "corrected": "Appell P.",
+    "reason": "Фамилия автора в каталоге второго издания 1922 года — Appell."
+  },
+  {
+    "id": "bibliography-appell-goursat-fatou-names",
+    "target": "bib:AppellGoursat1929",
+    "location": "Литература ко второму тому, II Е, № 8, оба тома, стр. 620",
+    "original": "Gorsat; Rieman; Faton; Fontions automorphes",
+    "corrected": "Goursat; Riemann; Fatou; Fonctions automorphes",
+    "reason": "Каталожные описания второго издания тома I (1929) и тома II (1930) подтверждают написание имён и заглавия. Авторство Пьера Фату для тома II сохранено."
   }
 ]
