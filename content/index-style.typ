@@ -79,5 +79,6 @@
 #let subject-index() = {
   set par(first-line-indent: 0pt, justify: false, leading: 0.45em)
   set text(size: 10pt)
+  show "℘(z)": $℘(z)$
   columns(2, gutter: 8mm, index-entries)
 }

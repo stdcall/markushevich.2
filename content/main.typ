@@ -47,5 +47,6 @@
 #include "07-05a-periodic-functions.typ"
 #include "07-06a-elliptic-basic-properties.typ"
 #include "07-06b-weierstrass-p-function.typ"
+#include "07-06c-elliptic-inversion.typ"
 #include "80-bibliography.typ"
 #include "90-index.typ"
