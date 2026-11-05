@@ -1,7 +1,7 @@
 {
   "entry": "content/main.typ",
   "output": "build/markushevich.2.pdf",
-  "stage": "draft",
+  "stage": "final",
   "pdf_navigation": {
     "outline_left": 0
   },

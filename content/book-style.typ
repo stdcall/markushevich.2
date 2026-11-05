@@ -132,6 +132,8 @@
   show regex("т\\. н\\."): [т.~н.]
   show regex("и\\. о\\."): [и.~о.]
   show regex("н\\. э\\."): [н.~э.]
+  show regex("у\\. л\\. н\\."): [у.~л.~н.]
+  show regex("У\\. л\\. н\\."): [У.~л.~н.]
   show regex("-[а-яё]{1,3}\\b"): it => it.text.replace("-", "‑")
   show heading.where(level: 1): it => {
     let appendix = (
@@ -339,14 +341,7 @@
   show outline.entry: set block(breakable: false)
   show outline.entry: it => context {
     let destination = object-location(it.element)
-    let pattern = destination.page-numbering()
-    let page-number = counter(page).at(destination)
-    let folio = if pattern == none { str(page-number.first()) } else {
-      numbering(pattern, ..page-number)
-    }
-    link(destination, it.indented(it.prefix(), [
-      #it.body()#h(0.5em)#box(width: 1fr, it.fill)#h(0.5em)#box(folio)
-    ]))
+    link(destination, it.indented(it.prefix(), it.inner()))
   }
   show: reference-rules
   keep-note-runs(body)

@@ -141,6 +141,7 @@ def normalize_outlines(raw, target, headings):
 
 def typst_args():
     return ["--root", str(ROOT), "--ignore-system-fonts",
+            "--ignore-embedded-fonts",
             "--font-path", str(ROOT / "assets/fonts"),
             "--input", "stage=" + CONFIG["stage"]]
 
@@ -226,7 +227,7 @@ def input_fingerprint(entry):
 def lint_sources():
     failures = []
     for path in source_files():
-        if not re.match(r"\d\d-", path.name):
+        if not re.match(r"(?:\d\d-|appendix-[a-d]-)", path.name):
             continue
         text = path.read_text()
         for line, body in enumerate(text.splitlines(), 1):

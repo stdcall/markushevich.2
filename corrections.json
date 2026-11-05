@@ -2677,7 +2677,7 @@
     "location": "Приложение, п. II.6; с. 586 издания 1968 года",
     "original": "Единственность функционалов на всём пространстве $E_R$.",
     "corrected": "Единственность функционалов на всём пространстве $E_P$.",
-    "reason": "Функционалы Λ действуют по переменной ζ в пространстве E_P. Утверждение о полноте порождённых функций в E_R сохраняется."
+    "reason": "Функционалы Λ действуют по переменной ζ в пространстве радиуса P. Утверждение о полноте порождённых функций в пространстве радиуса R сохраняется."
   },
   {
     "id": "index-broad-basis-original-locator",
@@ -2718,5 +2718,469 @@
     "original": "Gorsat; Rieman; Faton; Fontions automorphes",
     "corrected": "Goursat; Riemann; Fatou; Fonctions automorphes",
     "reason": "Каталожные описания второго издания тома I (1929) и тома II (1930) подтверждают написание имён и заглавия. Авторство Пьера Фату для тома II сохранено."
+  },
+  {
+    "id": "appendix-product-series-power",
+    "location": "Приложение, раздел III; с. 588 издания 1968 года",
+    "original": "$sum_(j=0)^oo a_j^((n)) c_j z^n$",
+    "corrected": "$sum_(j=0)^oo a_j^((n)) c_j z^j$",
+    "reason": "Степень переменной согласована с независимым индексом суммирования.",
+    "target": "eq:basis-dilate-general-series"
+  },
+  {
+    "id": "appendix-kernel-value-parenthesis",
+    "location": "Приложение, раздел III; с. 588 издания 1968 года",
+    "original": "`{F(z, ζ_n}`",
+    "corrected": "`{F(z, ζ_n)}`",
+    "reason": "Восстановлена пропущенная закрывающая скобка аргумента.",
+    "target": "thm:basis-evaluation-kernel-completeness"
+  },
+  {
+    "id": "appendix-dilate-fixed-function-series",
+    "location": "Приложение, раздел III; с. 588 издания 1968 года",
+    "original": "$f_n lr((z zeta_n))=sum_(n=0)^oo c_n (z zeta_n)^n$",
+    "corrected": "$f(z zeta_n)=sum_(j=0)^oo c_j (z zeta_n)^j$",
+    "reason": "Семейство образовано одной фиксированной функцией; внутренний индекс ряда не совпадает с номером функции.",
+    "target": "thm:basis-dilates-accumulation"
+  },
+  {
+    "id": "appendix-kernel-node-domain-and-germ-tail",
+    "location": "Приложение, раздел III; с. 588, 593 издания 1968 года",
+    "original": "Для общего ядра требуется только предельная точка узлов; если $f(z)$ аналитическая в начале координат и $lim_(n->oo) zeta_n=0$, вся система $lr({f(zeta_n z)})$ полна в каждом круге конечного радиуса.",
+    "corrected": "Для общего ядра все узлы лежат в $abs(zeta)<P$; для $f(z zeta)$ допустимы $abs(zeta_n)<=P$ при конечном $P=frac(R',R)$, а при $P=oo$ ограничения нет. Для ростка с ненулевыми тейлоровскими коэффициентами и последовательностью узлов, имеющей бесконечно много различных значений и удовлетворяющей $lim_(n->oo) zeta_n=0$, в каждом конечном круге полна достаточно поздняя часть системы.",
+    "reason": "Уточнены область определения функций и область действия вывода о полноте ростка. Предел последовательности узлов сохранён; полнота относится к достаточно поздней части системы в каждом фиксированном круге. Условие R′≥R и отсутствие сортировки движущихся узлов сохранены.",
+    "target": "thm:basis-dilates-accumulation"
+  },
+  {
+    "id": "appendix-indexed-upper-density-enumeration",
+    "location": "Приложение, раздел III; с. 589, 590, 591 издания 1968 года",
+    "original": "Произвольная последовательность в индексных верхних пределах и обратном рассуждении.",
+    "corrected": "В дискретной ветви индексных верхних пределов: различные узлы перечислены по неубыванию модуля и уходят на бесконечность; конечная предельная точка рассматривается отдельно.",
+    "reason": "Верхние пределы с номером узла зависят от перечисления. Это ограничение не относится к положительному нижнему пределу плотности в секторной теореме.",
+    "target": "eq:basis-zero-density-criterion"
+  },
+  {
+    "id": "appendix-multiplier-parameter-variable",
+    "location": "Приложение, раздел III; с. 590 издания 1968 года",
+    "original": "$abs(z)<=P=frac(R',R)$",
+    "corrected": "$abs(zeta)<=P=frac(R',R)$",
+    "reason": "Речь идёт о классе функций параметра ζ, а не исходной переменной z.",
+    "target": "eq:basis-regular-coefficient-limit"
+  },
+  {
+    "id": "appendix-sector-lower-density-exponent",
+    "location": "Приложение, раздел III; с. 591 издания 1968 года",
+    "original": "$liminf_(n->oo) frac(n,abs(zeta_n)^mu)=nu>0$",
+    "corrected": "$liminf_(n->oo) frac(n,abs(zeta_n)^rho)=nu>0$",
+    "reason": "Показатель согласован с порядком функции; нативный нижний предел сохранён.",
+    "target": "thm:carlson-nevanlinna-sector-uniqueness"
+  },
+  {
+    "id": "appendix-sector-density-cosine",
+    "location": "Приложение, раздел III; с. 591 издания 1968 года",
+    "original": "$liminf_(n->oo) frac(n,abs(zeta_n)^rho)>frac(sigma R^rho,pi cos alpha)$",
+    "corrected": "$liminf_(n->oo) frac(n,abs(zeta_n)^rho)>frac(sigma R^rho,pi cos(rho alpha))$",
+    "reason": "Восстановлен множитель ρ в аргументе косинуса из предшествующей теоремы; строгий диапазон угла и нижний предел сохранены.",
+    "target": "thm:basis-sector-dilate-completeness"
+  },
+  {
+    "id": "appendix-fixed-derivative-functionals-space",
+    "location": "Приложение, раздел III; с. 592 издания 1968 года",
+    "original": "$E_R$ для функций, аналитических при $abs(zeta)<P$.",
+    "corrected": "$E_P$ для функций, аналитических при $abs(zeta)<P$.",
+    "reason": "Пространство относится к параметру ζ.",
+    "target": "pt:basis-fixed-derivative-functionals"
+  },
+  {
+    "id": "appendix-recurrence-functional-argument",
+    "location": "Приложение, раздел III; с. 592, 593 издания 1968 года",
+    "original": "В правых частях $Lambda'_n lr((phi))$ и $Lambda''_n lr((phi))$ стоят производные $f$.",
+    "corrected": "В правых частях тех же функционалов стоят соответствующие производные $phi$.",
+    "reason": "Производные должны действовать на аргумент функционала; коэффициенты и порядки производных сохранены.",
+    "target": "eq:basis-finite-coefficient-recurrence"
+  },
+  {
+    "id": "appendix-moving-kernel-generated-space",
+    "location": "Приложение, раздел III; с. 593 издания 1968 года",
+    "original": "В теореме о порождённой системе указано $E_P$.",
+    "corrected": "В теореме о порождённой системе указано $E_R$.",
+    "reason": "Порождаемые функции зависят от z и аналитичны в круге радиуса R.",
+    "target": "thm:basis-moving-derivative-kernel"
+  },
+  {
+    "id": "appendix-product-kernel-notation",
+    "location": "Приложение, раздел III; с. 594 издания 1968 года",
+    "original": "$F(z,zeta)=f(z,zeta)$",
+    "corrected": "$F(z,zeta)=f(z zeta)$",
+    "reason": "В этом случае фиксированное ядро является функцией произведения аргументов.",
+    "target": "thm:basis-bounded-nodes-derivatives"
+  },
+  {
+    "id": "appendix-iterated-integral-dummy-variable",
+    "location": "Приложение, раздел III; с. 595 издания 1968 года",
+    "original": "$integral_0^(zeta_0) F(z,zeta)(zeta_0-z)^(n-1) dif zeta$",
+    "corrected": "$integral_0^(zeta_0) F(z,zeta)(zeta_0-zeta)^(n-1) dif zeta$",
+    "reason": "В формуле повторного интегрирования восстановлена переменная интегрирования.",
+    "target": "thm:basis-iterated-integral-kernel"
+  },
+  {
+    "id": "appendix-iterated-integral-nonzero-parameter",
+    "location": "Приложение, раздел III; с. 595 издания 1968 года",
+    "original": "$abs(zeta_0)<R$",
+    "corrected": "$0<abs(zeta_0)<P$",
+    "reason": "Параметр принадлежит кругу аналитичности ядра; при нулевом верхнем пределе все интегралы обращаются в нуль.",
+    "target": "thm:basis-iterated-integral-kernel"
+  },
+  {
+    "id": "appendix-normalized-primitive-order-marker",
+    "location": "Приложение, раздел III; с. 595 издания 1968 года",
+    "original": "В первой левой части $z^(-n) integral_0^z f(zeta) dif zeta$ отсутствует обозначение кратности.",
+    "corrected": "В первой левой части $z^(-n) integral_0^z (n) f(zeta) dif zeta$ восстановлено обозначение кратности.",
+    "reason": "Формула справа и семейство относятся к n-кратному интегралу.",
+    "target": "thm:basis-normalized-primitives"
+  },
+  {
+    "id": "appendix-divided-difference-series-denominator",
+    "location": "Приложение, раздел III; с. 596 издания 1968 года",
+    "original": "$sum_(j=2)^oo frac(z^(j-1) [(zeta'_n)^j-(zeta''_n)^j],j !)$",
+    "corrected": "$sum_(j=2)^oo frac(z^(j-1) [(zeta'_n)^j-(zeta''_n)^j],j !(zeta'_n-zeta''_n))$",
+    "reason": "В коэффициентах ряда восстановлен знаменатель разделённой разности.",
+    "target": "eq:basis-exponential-divided-difference"
+  },
+  {
+    "id": "appendix-disc-radius-stray-sign",
+    "location": "Приложение, раздел III; с. 596 издания 1968 года",
+    "original": "$abs(z)<>ln 2$",
+    "corrected": "$abs(z)<ln 2$",
+    "reason": "Удалён посторонний знак в продолжении оценки радиуса.",
+    "target": "eq:basis-exponential-divided-difference"
+  },
+  {
+    "id": "appendix-divided-functional-family-tilde",
+    "location": "Приложение, раздел III; с. 596 издания 1968 года",
+    "original": "В заключении о разделённых производных напечатано $lr({Lambda_n})$.",
+    "corrected": "В том же заключении напечатано $lr({tilde(Lambda)_n})$.",
+    "reason": "Сохранено обозначение непосредственно определённого семейства разделённых разностей.",
+    "target": "def:basis-divided-derivative-functionals"
+  },
+  {
+    "id": "appendix-sine-example-exponential-type",
+    "location": "Приложение, раздел III; с. 597 издания 1968 года",
+    "original": "$sin((frac(pi,2)+epsilon) z)$ отнесена к классу $[1,frac(pi,2)]$.",
+    "corrected": "Та же функция при $epsilon>0$ отнесена к классу $[1,frac(pi,2)+epsilon]$.",
+    "reason": "Экспоненциальный тип синуса равен положительной частоте аргумента.",
+    "target": "thm:boas-univalent-derivative-subsequence"
+  },
+  {
+    "id": "appendix-transmutation-indices-and-derivative-orders",
+    "location": "Приложение, раздел III; с. 597, 598 издания 1968 года",
+    "original": "В двух рядах стоит степень $z^(n+1)$; в производных встречаются записи без скобок вокруг порядка.",
+    "corrected": "В этих рядах стоит степень $z^(n+j)$; порядок производной записан в скобках, в том числе в повторной и последней формулах.",
+    "reason": "Индекс j суммируется; верхний индекс обозначает порядок производной, а не степень функции.",
+    "target": "eq:basis-generalized-derivative-functionals"
+  },
+  {
+    "id": "appendix-entire-type-coefficient-root-factor",
+    "location": "Приложение, раздел III; с. 597 издания 1968 года",
+    "original": "$root(j,abs(h_j^((n))))<c'_n$",
+    "corrected": "$j root(j,abs(h_j^((n))))<c'_n$",
+    "reason": "Восстановлен множитель j, необходимый для конечного экспоненциального типа и следующей оценки коэффициентов функционала.",
+    "target": "eq:basis-generalized-derivative-functionals"
+  },
+  {
+    "id": "appendix-transmuted-final-uniqueness-class",
+    "location": "Приложение, раздел III; с. 598 издания 1968 года",
+    "original": "Последний вывод для $lr({tilde(Lambda)^((n))})$: класс ниже $[1,sigma]$.",
+    "corrected": "Тот же последний вывод: класс ниже $[1,frac(R,sigma)]$.",
+    "reason": "Радиус установленной полноты равен R/σ; первый класс Ω ниже [1,R] не меняется.",
+    "target": "eq:basis-transmuted-derivative-functionals"
+  },
+  {
+    "id": "appendix-ibragimov-article-pages",
+    "location": "Приложение, раздел III; с. 592 издания 1968 года",
+    "original": "Страницы статьи И. И. Ибрагимова: 553–558.",
+    "corrected": "Страницы той же статьи: 553–568.",
+    "reason": "Исправлен подтверждённый диапазон страниц; библиографические сведения берутся из единственной записи .bib.",
+    "target": "note:appendix-author-17"
+  },
+  {
+    "id": "appendix-boas-general-expansion-pages",
+    "location": "Приложение, раздел III; с. 595 издания 1968 года",
+    "original": "Страницы General Expansion Theorems: 139–149.",
+    "corrected": "Страницы той же статьи: 139–143.",
+    "reason": "Исправлен подтверждённый диапазон страниц; остальные сведения не меняются.",
+    "target": "note:appendix-author-20"
+  },
+  {
+    "id": "appendix-c-taylor-constant",
+    "target": "eq:basis-system-taylor-coefficients",
+    "location": "Приложение, раздел IV; с. 598 издания 1968 года",
+    "original": "В (1) сумма начинается с $j=1$.",
+    "corrected": "Нижний предел заменён на $j=0$.",
+    "reason": "Полнота требует постоянных коэффициентов, использованных в (2) при j=0."
+  },
+  {
+    "id": "appendix-c-fixed-moment-row",
+    "target": "eq:basis-row-moment-growth",
+    "location": "Приложение, раздел IV; с. 599 издания 1968 года",
+    "original": "В (5) напечатано $alpha_n^((j))$.",
+    "corrected": "Восстановлено $alpha_k^((j))$.",
+    "reason": "При предельном переходе по j фиксирована строка k; справа стоит ρₖ."
+  },
+  {
+    "id": "appendix-c-approximating-system",
+    "target": "thm:basis-matrix-independence",
+    "location": "Приложение, раздел IV; с. 599 издания 1968 года",
+    "original": "В первом применении $L_k$ стоят $u_0(z)$ и $u_n lr((z))$.",
+    "corrected": "Восстановлены $f_0(z)$ и $f_n lr((z))$.",
+    "reason": "Это приближения из (2), составленные из введённой системы fₙ."
+  },
+  {
+    "id": "appendix-c-taylor-monomial",
+    "target": "thm:basis-matrix-independence",
+    "location": "Приложение, раздел IV; с. 599 издания 1968 года",
+    "original": "Внутри $L_k$ стоит $sum_(j=0)^n a_m^((j))$.",
+    "corrected": "Восстановлено $sum_(j=0)^n a_m^((j)) z^j$.",
+    "reason": "Функционал применяется к частичным суммам ряда Тейлора fₘ."
+  },
+  {
+    "id": "appendix-c-taylor-radius",
+    "target": "thm:basis-matrix-independence",
+    "location": "Приложение, раздел IV; с. 600 издания 1968 года",
+    "original": "Для $f in E_R$ указана корневая верхняя грань коэффициентов $<=R$.",
+    "corrected": "Правая часть заменена на $frac(1,R)$.",
+    "reason": "По формуле Коши–Адамара эта грань не превосходит обратного радиуса сходимости, в том числе нуля при бесконечном R."
+  },
+  {
+    "id": "appendix-c-functional-argument",
+    "target": "thm:basis-matrix-independence",
+    "location": "Приложение, раздел IV; с. 600 издания 1968 года",
+    "original": "В прозе напечатано $L_n lr((j))$.",
+    "corrected": "Восстановлено $L_n lr((f))$.",
+    "reason": "Аргумент функционала — функция f; j является суммируемым индексом."
+  },
+  {
+    "id": "appendix-c-residue-zero-exclusion",
+    "target": "eq:basis-newton-moment-growth",
+    "location": "Приложение, раздел IV; с. 602 издания 1968 года",
+    "original": "В сумме вычетов стоит ограничение $n!=0$.",
+    "corrected": "Восстановлено $a!=0$.",
+    "reason": "Суммирование ведётся по полюсам a; степень момента n фиксирована. Вклад полюса в нуле исчезает при достаточно больших n."
+  },
+  {
+    "id": "appendix-c-exterior-moment-modulus",
+    "target": "eq:basis-newton-first-exterior-pole",
+    "location": "Приложение, раздел IV; с. 603 издания 1968 года",
+    "original": "В первом равенстве для внешнего узла слева интеграл без модуля.",
+    "corrected": "Левая часть взята по модулю, как и правая.",
+    "reason": "Комплексный интеграл вообще не равен абсолютной величине суммы своих вычетов; равны их абсолютные величины."
+  },
+  {
+    "id": "appendix-c-node-index-start",
+    "target": "eq:basis-newton-functionals",
+    "location": "Приложение, раздел IV; с. 603 издания 1968 года",
+    "original": "Условия $abs(c_n)<R$ перечислены для $n=0,1,2,dots$.",
+    "corrected": "Индексы узлов начинаются с $n=1$.",
+    "reason": "Введены узлы c₁,c₂,…; индексы функционалов и полином P₀ не меняются."
+  },
+  {
+    "id": "appendix-c-inductive-divisor",
+    "target": "eq:basis-newton-divisibility",
+    "location": "Приложение, раздел IV; с. 604 издания 1968 года",
+    "original": "После $phi_n lr((c_(n+1)))=0$ вновь утверждается аналитичность $frac(f(z),P_n lr((z)))$.",
+    "corrected": "В заключении знаменатель заменён на $P_(n+1)(z)$.",
+    "reason": "Аналитичность f/Pₙ уже предполагалась; следующий нуль позволяет дополнительно разделить на z−cₙ₊₁."
+  },
+  {
+    "id": "appendix-c-polynomial-leading-coefficient",
+    "target": "thm:basis-triangular-polynomial-independence",
+    "location": "Приложение, раздел IV; с. 600 издания 1968 года",
+    "original": "В теореме VI₂ напечатано $a_n^((j))!=0$.",
+    "corrected": "Восстановлено $a_n^((n))!=0$.",
+    "reason": "Условие требует точную степень n, а не ненулевость каждого коэффициента."
+  },
+  {
+    "id": "appendix-c-sparse-node-model",
+    "target": "eq:basis-newton-sparse-polynomials",
+    "location": "Приложение, раздел IV; с. 605–607 и 610 издания 1968 года",
+    "original": "В произведении для $P_n$, суммах вычетов, произведениях для $B_k$ и системе значений нижний индекс равен нулю. На с. 610 те же произведения начинаются с $k=0$; последний множитель равен $2^([sqrt(n)]+1) ([sqrt(n+1)]+2)!$.",
+    "corrected": "Все индексы действительных ненулевых узлов и полюсов начинаются с 1; $P_n=z^(n-[sqrt(n)]) product_(k=1)^[sqrt(n)](z-rho_k)$. В оценке на с. 610 произведения также начинаются с $k=1$; $product_(k=1)^[sqrt(n+1)] (1-rho_k)=frac(2,([sqrt(n+1)]+2)!)$, и последний множитель равен $2^[sqrt(n)] ([sqrt(n+1)]+2)!$.",
+    "reason": "По определению Pₙ имеет ровно n корней с кратностями и [√n] ненулевых узлов. Старое произведение имело степень n+1. Замена проведена через все частичные дроби, веса и треугольную систему; ρ₀ и γ₀ остаются лишь неиспользуемыми дополнительными данными. Та же нумерация ненулевых узлов в оценке ядра даёт явно выписанное значение произведения; после деления сохранённой грубой оценки числителя получается указанный последний множитель."
+  },
+  {
+    "id": "appendix-c-coefficient-error-proof",
+    "target": "eq:basis-newton-sparse-error-bound",
+    "location": "Приложение, раздел IV; с. 606–607 издания 1968 года",
+    "original": "В оценке коэффициентов используется окружность $abs(z)=1/4$ и теряется неограниченный множитель $M_0$; нижняя оценка сразу строга, а затем используется грубый множитель числа слагаемых.",
+    "corrected": "Вспомогательная окружность для $M_0$ и соответствующая оценка Коши заменены на $abs(z)=1/3$. До выбора ненулевой функции неравенства слабые; промежуточная сумма оценена как $M_f frac(4^(n+1-[sqrt(n+1)])-1,3)$. Для $M_f$ оставлена окружность $abs(z)=1/4$; итоговое основание 16 сохранено.",
+    "reason": "Запас между основаниями 3 и 4 поглощает субэкспоненциальный рост M₀. Геометрическая сумма даёт постоянную C₅, независимую от n. Начальное сравнение — нестрогое неравенство треугольника; для построенной далее ненулевой функции окончательная оценка строга."
+  },
+  {
+    "id": "appendix-c-residue-derivative-order",
+    "target": "eq:basis-newton-sparse-error-bound",
+    "location": "Приложение, раздел IV; с. 606 издания 1968 года",
+    "original": "Первый порядок производной напечатан как $n[sqrt(n+1)]-j$.",
+    "corrected": "Восстановлено $n-[sqrt(n+1)]-j$.",
+    "reason": "Этот порядок даётся извлечением коэффициента и уже стоит в соседнем факториале."
+  },
+  {
+    "id": "appendix-c-residue-error-upper-limit",
+    "target": "eq:basis-newton-sparse-error-bound",
+    "location": "Приложение, раздел IV; с. 606 издания 1968 года",
+    "original": "Верхний предел первой суммы остатка равен $n-[sqrt(n-1)]$.",
+    "corrected": "Восстановлено $n-[sqrt(n+1)]$.",
+    "reason": "Это степень числителя p в частичных дробях. Старый предел иногда добавляет член с отрицательным факториалом."
+  },
+  {
+    "id": "appendix-c-finite-radius-iff",
+    "target": "eq:basis-newton-root-criterion",
+    "location": "Приложение, раздел IV; с. 605 издания 1968 года",
+    "original": "Корневой критерий заявлен как необходимый и достаточный без ограничения радиуса.",
+    "corrected": "К утверждению «тогда и только тогда» добавлено $R<oo$. Следующее достаточное условие сохранено без этого ограничения.",
+    "reason": "Для целых функций постоянные ненулевые узлы дают базис Тейлора вокруг узла, но нормированные корни стремятся к z−α, а не к z. Необходимость использует конечную граничную окружность; достаточность верна также при бесконечном радиусе."
+  },
+  {
+    "id": "appendix-d-dg01",
+    "target": "lem:analytic-basis-holomorphic-parameter",
+    "location": "Приложение, раздел IV; с. 608 издания 1968 года",
+    "original": "$abs(zeta)<=rho<R$.",
+    "corrected": "$abs(zeta)<=rho<P$.",
+    "reason": "Радиус P относится к независимой переменной ζ; R ограничивает z."
+  },
+  {
+    "id": "appendix-d-dg02",
+    "target": "eq:basis-uniform-parameter-tail",
+    "location": "Приложение, раздел IV; с. 609 издания 1968 года",
+    "original": "Семейство $lr({sum_(j=0)^oo L_j lr((f)) f_j lr((z))})$; «для заданного $zeta>0$»; в центральном хвосте $F(z,zeta)$.",
+    "corrected": "Семейство $lr({sum_(j=0)^n L_j lr((f)) f_j lr((z))})$; $epsilon>0$; в центральном хвосте $F(z,zeta_k)$.",
+    "reason": "Применяется равностепенная непрерывность конечных частичных сумм. Конечное покрытие и хвосты в его центрах дают равномерную оценку."
+  },
+  {
+    "id": "appendix-d-dg03",
+    "target": "lem:analytic-basis-holomorphic-parameter",
+    "location": "Приложение, раздел IV; с. 609 издания 1968 года",
+    "original": "В определении метрики указано $f(z) in E_k$.",
+    "corrected": "Восстановлено $f(z) in E_R$.",
+    "reason": "Пространство определяется исчерпанием rₙ→R; Eₖ здесь не введено."
+  },
+  {
+    "id": "appendix-d-dg04",
+    "target": "eq:newton-associated-reciprocal",
+    "location": "Приложение, раздел IV; с. 610 издания 1968 года",
+    "original": "В конце цепочки стоит $frac(1,P_(n+1) lr((z)))$.",
+    "corrected": "Восстановлено $frac(1,P_(n+1) lr((zeta)))$.",
+    "reason": "Переменная интегрирования z исчезает; полученная ассоциированная функция зависит от ζ."
+  },
+  {
+    "id": "appendix-d-dg05",
+    "target": "eq:associated-function-continuation",
+    "location": "Приложение, раздел IV; с. 611 издания 1968 года",
+    "original": "Два разложения сравниваются при $abs(zeta)>=R$, $abs(z)<R$.",
+    "corrected": "Общая область сравнения: $abs(zeta)>=R$, $abs(z)<r$.",
+    "reason": "Меньшее разложение известно лишь в круге радиуса r."
+  },
+  {
+    "id": "appendix-d-dg06",
+    "target": "pt:analytic-basis-inward-basis-continuation",
+    "location": "Приложение, раздел IV; с. 611, 612, 615, 616, 617 издания 1968 года",
+    "original": "В девяти местах, относящихся к произвольной внутренней границе аналитичности, напечатана цифра $1$.",
+    "corrected": "В этих девяти местах восстановлен параметр $l$.",
+    "reason": "Это контур на с. 611; два места на с. 612; область на с. 615; четыре места на с. 616 и условие достаточности на с. 617. Единичные границы отдельного примера не изменены."
+  },
+  {
+    "id": "appendix-d-dg07",
+    "target": "eq:inward-basis-kernel-expansion",
+    "location": "Приложение, раздел IV; с. 611 издания 1968 года",
+    "original": "Перед знаменателем ядра ζ−z напечатана непарная вертикальная черта.",
+    "corrected": "Сохранено комплексное ядро $frac(1,zeta-z)$ без непарной черты.",
+    "reason": "Соседние разложения и аналитичность используют комплексную разность, а не её модуль."
+  },
+  {
+    "id": "appendix-d-dg08",
+    "target": "thm:analytic-basis-inward-kernel-characterization",
+    "location": "Приложение, раздел IV; с. 612 издания 1968 года",
+    "original": "Заголовок повторно называет теорему VII.",
+    "corrected": "Номер этой теоремы — VIII.",
+    "reason": "Это следующая теорема после VII; последующие авторские ссылки указывают VIII."
+  },
+  {
+    "id": "appendix-d-dg09",
+    "target": "thm:analytic-basis-inward-kernel-characterization",
+    "location": "Приложение, раздел IV; с. 612 издания 1968 года",
+    "original": "В теореме VIII: «для каждого из пространств $E_R$, $l<r<=R$».",
+    "corrected": "Восстановлено $E_r$, $l<r<=R$.",
+    "reason": "Квантор относится к каждому меньшему кругу, радиус которого обозначен r."
+  },
+  {
+    "id": "appendix-d-dg10",
+    "target": "eq:polynomial-triangular-monomial-expansion",
+    "location": "Приложение, раздел IV; с. 612 издания 1968 года",
+    "original": "$z^j=sum_(n=0)^j l_n^((j)) f_j lr((z))$.",
+    "corrected": "$z^j=sum_(n=0)^j l_n^((j)) f_n lr((z))$.",
+    "reason": "В треугольном разложении суммируются разные полиномы с индексом n."
+  },
+  {
+    "id": "appendix-d-dg11",
+    "target": "eq:geometric-partial-sum-kernel",
+    "location": "Приложение, раздел IV; с. 613 издания 1968 года",
+    "original": "В примере геометрических сумм: $rho>max(r,l)$.",
+    "corrected": "В этом примере: $rho>max(r,1)$.",
+    "reason": "У явно выписанного ряда особая граница равна единице; произвольный l не даёт условия его равномерной сходимости."
+  },
+  {
+    "id": "appendix-d-dg12",
+    "target": "def:exterior-analytic-function-space",
+    "location": "Приложение, раздел IV; с. 613, 615 издания 1968 года",
+    "original": "Функционалы заданы на $E_l$; в позднем предложении сильная линейная независимость указана в $E_r$.",
+    "corrected": "Восстановлены внешние пространства $tilde(E)_l$ и $tilde(E)_r$ соответственно.",
+    "reason": "Оба предложения относятся к внешним функциям, обращающимся в нуль в бесконечности."
+  },
+  {
+    "id": "appendix-d-dg13",
+    "target": "eq:exterior-basis-cauchy-expansion",
+    "location": "Приложение, раздел IV; с. 613 издания 1968 года",
+    "original": "$max(l,r)>rho$.",
+    "corrected": "$rho>max(l,r)$.",
+    "reason": "Внешний параметр ядра должен быть отделён от внутреннего круга и границы l."
+  },
+  {
+    "id": "appendix-d-dg14",
+    "target": "eq:reciprocal-polynomial-inversion",
+    "location": "Приложение, раздел IV; с. 614 издания 1968 года",
+    "original": "$phi_n lr((z))=z^(n+1)+alpha_n^((1)) z^n+dots+alpha_n^((n))$.",
+    "corrected": "$phi_(n+1) lr((z))=z^(n+1)+alpha_n^((1)) z^n+dots+alpha_n^((n)) z$, при прежнем $phi_0=1$.",
+    "reason": "Это ровно введённое преобразование ωₙ(1/z); одновременно восстанавливаются сдвинутый индекс и последний множитель z."
+  },
+  {
+    "id": "appendix-d-dg15",
+    "target": "eq:associated-function-telescoping",
+    "location": "Приложение, раздел IV; с. 615 издания 1968 года",
+    "original": "Слева в телескопическом равенстве стоит $frac(1,zeta^(n+2))$.",
+    "corrected": "Слева должно быть $frac(1,zeta^(n+1))$.",
+    "reason": "Разности правой части телескопируются к степени −n−1."
+  },
+  {
+    "id": "appendix-d-dg16",
+    "target": "pt:analytic-basis-broad-basis-duality",
+    "location": "Приложение, раздел IV; с. 615 издания 1968 года",
+    "original": "Для единственности функционалов на $E_r$ указано $l<=r<R$.",
+    "corrected": "Для внутреннего пространства: $l<r<=R$.",
+    "reason": "Восстановлен интервал исходной гипотезы. Отдельная внешняя граница ρ=l сохраняется."
+  },
+  {
+    "id": "appendix-d-dg17",
+    "target": "eq:generalized-faber-polynomial-definition",
+    "location": "Приложение, раздел IV; с. 616 издания 1968 года",
+    "original": "Второй член полинома содержит $alpha_1^((n)) z^(n+1)$.",
+    "corrected": "Восстановлено $alpha_1^((n)) z^(n-1)$.",
+    "reason": "Это полиномиальная часть степени n; далее в доказательстве уже стоит нисходящая степень n−1."
+  },
+  {
+    "id": "appendix-d-dg18",
+    "target": "thm:analytic-basis-generalized-faber-broad-basis",
+    "location": "Приложение, раздел IV; с. 617 издания 1968 года",
+    "original": "В последнем заключении системой базиса внутреннего $E_r$ названа $lr({omega_n lr((z))})$.",
+    "corrected": "В последнем заключении восстановлена система $lr({p_n lr((z))})$ в $E_r$, $r>l$.",
+    "reason": "Это минимальное заключение доказанной теоремы о полиномах; внешний промежуточный результат не подменяет внутренний базис."
   }
 ]

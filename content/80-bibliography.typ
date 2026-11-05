@@ -260,6 +260,58 @@
     full: true,
   )]
   <bib:Markushevich1943Completeness>
+  #bib-entry[#bib-description(
+    "Gelfond1938AnalyticSystems",
+    mention: false,
+    full: true,
+  )]
+  <bib:Gelfond1938AnalyticSystems>
+  #bib-entry[#bib-description(
+    "Carlson1914TaylorSeries",
+    mention: false,
+    full: true,
+  )]
+  <bib:Carlson1914TaylorSeries>
+  #bib-entry[#bib-description(
+    "NevanlinnaNevanlinna1922",
+    mention: false,
+    full: true,
+  )]
+  <bib:NevanlinnaNevanlinna1922>
+  #bib-entry[#bib-description(
+    "Ibragimov1939AnalyticSystems",
+    mention: false,
+    full: true,
+  )]
+  <bib:Ibragimov1939AnalyticSystems>
+  #bib-entry[#bib-description(
+    "Gontcharoff1930DerivativesThesis",
+    mention: false,
+    full: true,
+  )]
+  <bib:Gontcharoff1930DerivativesThesis>
+  #bib-entry[#bib-description(
+    "Whittaker1935Interpolatory",
+    mention: false,
+    full: true,
+  )]
+  <bib:Whittaker1935Interpolatory>
+  #bib-entry[#bib-description(
+    "Boas1940GeneralExpansion",
+    mention: false,
+    full: true,
+  )]
+  <bib:Boas1940GeneralExpansion>
+  #bib-entry[#bib-description(
+    "Boas1940UnivalentDerivatives",
+    mention: false,
+    full: true,
+  )]
+  <bib:Boas1940UnivalentDerivatives>
+  #bib-entry[#bib-description("Walsh1935", mention: false, full: true)]
+  <bib:Walsh1935>
+  #bib-entry[#bib-description("Zygmund1935", mention: false, full: true)]
+  <bib:Zygmund1935>
   #heading(level: 2, numbering: none)[Дополнительная литература]
   <back:editorial-sources>
   #bib-entry[#bib-description("deBranges1985", mention: false, full: true)]

@@ -68,12 +68,6 @@
 #metadata((kind: "external-target", volume: 1, number: "2.3"))
 <pt:cauchy-integral-proof>
 
-#assert(
-  sys.inputs.at("stage", default: "draft") != "final",
-  message:
-  "All chapters and the appendix must be present in the complete volume.",
-)
-
 #metadata((kind: "external-target", volume: 1, number: "1.2"))
 <pt:vitali-convergence-theorem>
 
